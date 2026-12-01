@@ -1,6 +1,6 @@
 {
   "schema": "leak-cases/firms@1",
-  "updated": "2026-11-09",
+  "updated": "2026-12-01",
   "about": "개인정보 유출 공동소송에서 원고를 받는 법무법인의 공개 조건. 각 법인 페이지에 적힌 내용을 옮긴 것이고, 추천이나 순위가 아니다. 이 목록을 만든 사람은 변호사가 아니며 어느 법인에서도 대가를 받지 않는다.",
   "order": "사건마다 법무법인 이름 순(영문 먼저, 그다음 가나다순)으로 놓았다. 다른 기준으로 정렬하지 않는다.",
   "stale_after_days": 30,
@@ -27,7 +27,7 @@
           "url": "https://novalaw.kr/tving/",
           "documents": "미기재. 카카오뱅크 계좌는 받지 않음",
           "quote": "0원. 초기 착수금 없이",
-          "checked": "2026-11-09",
+          "checked": "2026-12-01",
           "apply_url": "https://url.kr/u9khn7",
           "steps": [
             "노바 티빙 페이지의 「폼 작성하기」를 누르면 모두싸인 전자계약서 「[법무법인 노바] 티빙 개인정보 유출 집단소송 위임계약서」가 열린다",
@@ -48,7 +48,7 @@
           "url": "https://classaction.lawfirmthe-h.com/lawsuit/tving/mobile",
           "documents": "미기재",
           "quote": "1차 모집: 2026년 6월 4일 ~ (모집 마감일 추후 공지)",
-          "checked": "2026-11-09",
+          "checked": "2026-12-01",
           "apply_url": "https://classaction.lawfirmthe-h.com/lawsuit/tving/participate",
           "steps": [
             "참여 페이지에서 이름과 휴대폰 번호를 넣고 본인 인증을 한다",
@@ -77,13 +77,13 @@
           "round": "2차, 1차는 마감",
           "deadline": null,
           "upfront": "착수금 0원, 2차 참가비 5,000원 (1회, 결제 후 환불 불가)",
-          "success_fee": "20% (1차 안내 기준, 2차 페이지에는 비율 미기재)",
+          "success_fee": "20% (세담 사건 목록 기준. 2차 사건 페이지에는 비율 미기재)",
           "if_lost": "참가비 외 부담 없음",
           "intake": "웹 신청, 본인확인, 서류 제출 후 참가비 결제",
           "url": "https://sedam-classaction.co.kr/tving2",
           "documents": "위임장, 피해 증빙 (유출 통지 또는 가입 이력)",
           "quote": "현재 31,523명 참여 · 목표 100,000명. 1회 참가비 5,000원만 받으며, 별도의 착수금이나 추가 부담은 없습니다.",
-          "checked": "2026-11-09",
+          "checked": "2026-12-01",
           "apply_url": "https://sedam-classaction.co.kr/tving2",
           "steps": [
             "사건 페이지에서 참여 신청을 누르고 본인 명의 휴대폰으로 본인확인을 한다",
@@ -125,7 +125,7 @@
           "url": "https://lkbps.com/bbs/board.php?bo_table=info&wr_id=810",
           "documents": "쿠팡 가입 이력 자료 (통지 캡처, 배송 문자, 탈퇴 메일 등)",
           "quote": "현재 4차 참여자 모집을 진행 중",
-          "checked": "2026-11-09",
+          "checked": "2026-12-01",
           "steps": [
             "LKB평산 쿠팡 안내 페이지의 홈페이지 신청서를 작성하고 쿠팡 가입 이력 자료를 올린다 (통지 문자를 지웠다면 예전 배송 문자, 탈퇴 안내 메일, 고객센터 문의 내역도 된다)",
             "법인 페이지에 적힌 계좌로 착수금을 입금한다. 입금자명은 신청서와 같게 쓴다",
@@ -188,7 +188,7 @@
           "url": "https://www.classaction.ai.kr/",
           "documents": "쿠팡 회원정보 화면 캡처, 받을 계좌",
           "quote": "현재 6차 원고단 모집중",
-          "checked": "2026-11-09",
+          "checked": "2026-12-01",
           "note": "법무법인 한 곳이 아니라 여러 곳이 함께 꾸린 대리인단 이름으로 모집한다.",
           "apply_url": "https://www.classaction.ai.kr/apply.html",
           "steps": [
@@ -210,7 +210,7 @@
           "url": "https://sedam-classaction.co.kr/coupang",
           "documents": "유출 통지 또는 공식 확인 결과, 위임장",
           "quote": "참가비 10,000원(부가세 포함)·성과보수 10%(부가세 포함)",
-          "checked": "2026-11-09",
+          "checked": "2026-12-01",
           "steps": [
             "사건 페이지에서 참여 신청을 누르고 본인 명의 휴대폰으로 본인확인을 한다",
             "이름, 연락처 같은 기본 정보를 입력한다",
@@ -252,7 +252,7 @@
           "documents": "미기재",
           "note": "안내를 받은 사람만 추가 접수한다고 적혀 있다.",
           "quote": "4차 추가 접수(안내받은 분)",
-          "checked": "2026-11-09",
+          "checked": "2026-12-01",
           "apply_url": "https://m.site.naver.com/1OrsS",
           "steps": [
             "안내 문자나 메일을 받은 사람만 「4차 추가 접수」 폼으로 신청한다",
@@ -287,7 +287,7 @@
           "url": "https://www.daeryunlaw.com/suit",
           "documents": "미기재",
           "quote": "상담 폼이 목록에 남아 있고 모집 상태는 적혀 있지 않다",
-          "checked": "2026-11-09",
+          "checked": "2026-12-01",
           "steps": [
             "집단소송 상담 접수 폼에 이름, 연락처, 지역을 남기면 법인이 연락한다"
           ],
@@ -310,7 +310,7 @@
           "url": "https://www.jihyanglaw.com/?p=3553",
           "documents": "미기재",
           "quote": "10,000원의 비용(인지대, 송달료 등)",
-          "checked": "2026-11-09",
+          "checked": "2026-12-01",
           "note": "모집 글의 전자계약 링크가 열리지 않는다(2026-11-09). 네이버 카페 「롯데카드 소송 참여방법」 게시판에서 최신 링크를 확인한다.",
           "steps": [
             "지향 네이버 카페(cafe.naver.com/respectmyprivacy)의 「롯데카드 소송 참여방법」 게시판에서 최신 전자계약 링크를 연다",
@@ -326,7 +326,7 @@
       "firms": [
         {
           "firm": "노바",
-          "status": "open",
+          "status": "closed",
           "round": null,
           "deadline": null,
           "upfront": "미기재 (위임계약서에서 확인)",
@@ -335,8 +335,8 @@
           "intake": "웹 폼",
           "url": "https://novalaw.kr/bike/",
           "documents": "미기재",
-          "quote": "착수금·성공보수 등 구체적인 위임 조건은 접수 링크의 위임계약서에서 확인한 뒤 동의 여부를 결정하실 수 있습니다",
-          "checked": "2026-11-09",
+          "quote": "신규 접수는 마감되었습니다.",
+          "checked": "2026-12-01",
           "apply_url": "https://url.kr/tj17vm",
           "steps": [
             "노바 따릉이 페이지의 「폼 작성하기」로 접수 링크를 연다",
@@ -390,7 +390,7 @@
           "url": "https://sedam-classaction.co.kr/gangnamunni",
           "documents": "유출 통지 또는 공식 확인 결과, 위임장",
           "quote": "모집 목표 100,000명 · 접수 중. 참가비 10,000원(부가세 포함)·성과보수 10%(부가세 포함)",
-          "checked": "2026-11-09",
+          "checked": "2026-12-01",
           "steps": [
             "사건 페이지에서 참여 신청을 누르고 본인 명의 휴대폰으로 본인확인을 한다",
             "이름, 연락처 같은 기본 정보를 입력한다",
@@ -436,7 +436,7 @@
           "url": "https://sedam-classaction.co.kr/shinhan",
           "documents": "유출 통지 또는 공식 확인 결과, 위임장",
           "quote": "참가비 10,000원(부가세 포함)·성과보수 10%(부가세 포함)",
-          "checked": "2026-11-09",
+          "checked": "2026-12-01",
           "steps": [
             "사건 페이지에서 참여 신청을 누르고 본인 명의 휴대폰으로 본인확인을 한다",
             "이름, 연락처 같은 기본 정보를 입력한다",
@@ -463,7 +463,7 @@
           "url": "https://sedam-classaction.co.kr/duo2",
           "documents": "유출 통지 또는 공식 확인 결과, 위임장",
           "quote": "모집 목표 100,000명 · 접수 중. 참가비 10,000원·성과보수 10%",
-          "checked": "2026-11-09",
+          "checked": "2026-12-01",
           "steps": [
             "사건 페이지에서 참여 신청을 누르고 본인 명의 휴대폰으로 본인확인을 한다",
             "이름, 연락처 같은 기본 정보를 입력한다",
@@ -480,17 +480,17 @@
       "firms": [
         {
           "firm": "세담",
-          "status": "open",
+          "status": "open_unconfirmed",
           "round": null,
           "deadline": null,
           "upfront": "참가비 10,000원 (부가세 포함, 1회, 결제 후 환불 불가)",
-          "success_fee": "미기재 (위임계약서 확인)",
+          "success_fee": "10% (세담 사건 목록 기준. 사건 페이지에는 비율 미기재)",
           "if_lost": "참가비 외 부담 없음",
           "intake": "웹 신청, 본인 명의 휴대폰 인증, 서류 제출과 전자서명 후 참가비 결제",
           "url": "https://sedam-classaction.co.kr/fly",
           "documents": "유출 통지 또는 공식 확인 결과, 위임장",
           "quote": "모집 목표 100,000명 · 접수 중. 1회 참가비 10,000원만 받으며, 별도의 착수금이나 추가 부담은 없습니다.",
-          "checked": "2026-11-09",
+          "checked": "2026-12-01",
           "steps": [
             "사건 페이지에서 참여 신청을 누르고 본인 명의 휴대폰으로 본인확인을 한다",
             "이름, 연락처 같은 기본 정보를 입력한다",
@@ -498,7 +498,8 @@
             "마지막에 참가비 10,000원을 결제하면 참여가 확정된다 (결제 후 환불 불가, 법인 귀책 제외)",
             "법무법인 검토 후 참여 승인 안내가 온다"
           ],
-          "confirm": "세담 집단소송센터 「접수내역 조회」 https://sedam-classaction.co.kr/check"
+          "confirm": "세담 집단소송센터 「접수내역 조회」 https://sedam-classaction.co.kr/check",
+          "note": "사건 페이지 상단은 「접수 중」인데 본문은 「유출 사실이 공식 확인되면 접수를 개시합니다」라고 적혀 있다. 신청 전에 법인에 확인한다."
         }
       ]
     },
@@ -711,6 +712,26 @@
       "case": "daekyo_macadamia",
       "checked": "2026-11-10",
       "note": "새로 들어온 사건. 법무법인 모집 여부는 아직 확인하지 않았다."
+    },
+    {
+      "case": "sk_planet_gifticon",
+      "checked": "2026-12-01",
+      "note": "새로 들어온 사건. 법무법인 모집 공지를 찾지 못했다."
+    },
+    {
+      "case": "gs_construction_xi",
+      "checked": "2026-12-01",
+      "note": "새로 들어온 사건. 법무법인 모집 공지를 찾지 못했다."
+    },
+    {
+      "case": "giftiel",
+      "checked": "2026-12-01",
+      "note": "새로 들어온 사건. 법무법인 모집 공지를 찾지 못했다."
+    },
+    {
+      "case": "nol_universe_interpark",
+      "checked": "2026-12-01",
+      "note": "새로 들어온 사건. 법무법인 모집 공지를 찾지 못했다."
     }
   ]
 }
