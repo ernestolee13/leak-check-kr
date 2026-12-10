@@ -3497,27 +3497,36 @@
         "how": "회사 조회 페이지는 아직 없다. 대상자에게 문자로 개별 통지했으니, 받은 문자나 우편고객센터로 확인한다.",
         "checked": "2026-12-10"
       },
-      "notices": [],
+      "notices": [
+        {
+          "channel": "문자 (Web발신)",
+          "sender": "우체국",
+          "date": "2026-11",
+          "opening": "우체국 개인정보 유출 사실 통지 및 사과 말씀. 먼저 우체국을 이용해 주시는 고객님의 소중한 개인정보를 안전하게 지켜드리지 못하여 큰 심려와 우려를 끼쳐 드린 점에 대해 머리 숙여 깊이 사과드립니다.",
+          "basis": "user_post"
+        }
+      ],
       "search": {
         "mail": [
-          "우정사업본부 개인정보 유출"
-        ],
-        "sms": [
+          "우체국 개인정보 유출",
           "우정사업본부"
         ],
-        "basis": "suggested"
+        "sms": [
+          "우체국 개인정보 유출 사실 통지"
+        ],
+        "basis": "notice_text"
       },
       "contact": "우편고객센터 1588-1300",
       "limitation_earliest": "2029-11",
       "sources": [
         "https://www.koreancenter.or.kr/news/articleView.html?idxno=1447795",
-        "https://news.mtn.co.kr/article/2026113020363659809"
+        "https://news.mtn.co.kr/article/2026113020363659809",
+        "https://gall.dcinside.com/mgallery/board/view/?id=kyoani&no=775465"
       ],
       "review": "pending",
       "scope_note": "발송인과 수취인의 이름, 주소, 전화번호가 유출됐다. 금융정보는 포함되지 않았다고 우정사업본부가 설명했다.",
       "fraud_warning": "주소 변경, 추가 배송비 결제, 유출 보상을 내세운 문자의 URL 접속과 QR 스캔을 하지 말고, 배송이 의심되면 인터넷우체국이나 앱에서 직접 등기번호를 조회하라고 안내했다.",
-      "note": "배달장소 변경서비스와 비회원 로그인은 중단됐다.",
-      "confidence": "press_only"
+      "note": "배달장소 변경서비스와 비회원 로그인은 중단됐다."
     },
     {
       "id": "yellow_umbrella",
@@ -3543,32 +3552,33 @@
       },
       "notices": [
         {
-          "channel": "홈페이지 공지",
-          "sender": "중소기업중앙회",
-          "date": "2026-11-14",
-          "opening": "제목: 개인정보 유출 가능성 및 침해사고",
-          "basis": "press"
+          "channel": "문자 (Web발신)",
+          "sender": "[노란우산]",
+          "date": "2026-11",
+          "opening": "[노란우산] 개인정보 유출 및 침해사고 통지. 중소기업중앙회입니다. 최근 노란우산 홈페이지 비정상 접근이 있어, 외부 전문기관을 통해 정밀 조사를 진행한 결과, 비인가자인 제3자가 고객님의 개인정보를 조회한 것으로 확인되었습니다.",
+          "basis": "user_post"
         }
       ],
       "search": {
         "mail": [
-          "중소기업중앙회 개인정보 유출"
-        ],
-        "sms": [
+          "노란우산 개인정보 유출",
           "중소기업중앙회"
         ],
-        "basis": "suggested"
+        "sms": [
+          "[노란우산] 개인정보 유출 및 침해사고 통지"
+        ],
+        "basis": "notice_text"
       },
       "contact": "노란우산 고객센터 1666-9988",
       "limitation_earliest": "2029-11",
       "sources": [
         "https://www.koreancenter.or.kr/news/articleView.html?idxno=1441596",
-        "https://news.mtn.co.kr/article/2026111416393615682"
+        "https://news.mtn.co.kr/article/2026111416393615682",
+        "https://blog.naver.com/bgb1234s/224482228167"
       ],
       "review": "pending",
       "scope_note": "고객별로 유출 항목이 다를 수 있다. 주민번호 뒷자리는 암호화돼 유출되지 않았고, 은행 계좌 비밀번호는 수집하지 않는다고 설명했다.",
-      "fraud_warning": "중기중앙회나 노란우산 관계자를 사칭해 금전이나 대출을 요구하거나 아이디와 비밀번호 입력을 요구하는 전화와 문자에 응하지 말라고 당부했다.",
-      "confidence": "press_only"
+      "fraud_warning": "중기중앙회나 노란우산 관계자를 사칭해 금전이나 대출을 요구하거나 아이디와 비밀번호 입력을 요구하는 전화와 문자에 응하지 말라고 당부했다."
     },
     {
       "id": "sema_mutual_aid",
@@ -3692,11 +3702,11 @@
       },
       "notices": [
         {
-          "channel": "홈페이지 공지",
-          "sender": "굿닥",
-          "date": "2026-12-03",
-          "opening": "2026년 11월 27일 API 인증 취약점을 통해 굿닥의 예약관리 서비스 시스템에 허가받지 않은 접근이 발생했다",
-          "basis": "press"
+          "channel": "문자 (Web발신)",
+          "sender": "주식회사 굿닥",
+          "date": "2026-12",
+          "opening": "안녕하세요, 주식회사 굿닥입니다. 고객님의 개인정보가 유출되어 깊은 사과의 말씀 드립니다.",
+          "basis": "user_post"
         }
       ],
       "search": {
@@ -3704,21 +3714,22 @@
           "굿닥 개인정보 유출"
         ],
         "sms": [
-          "굿닥"
+          "굿닥",
+          "주식회사 굿닥입니다"
         ],
-        "basis": "suggested"
+        "basis": "notice_text"
       },
       "contact": "",
       "limitation_earliest": "2029-12",
       "sources": [
         "https://inews24.com/view/2033402",
         "https://dailypharm.com/user/news/345316",
-        "https://www.segye.com/newsView/20261203506221"
+        "https://www.segye.com/newsView/20261203506221",
+        "https://cafe.naver.com/cafe1535/1919102"
       ],
       "review": "pending",
       "fraud_warning": "개인정보 확인이나 금전 이체를 요구하는 전화, 문자, 이메일에 응하지 말고 출처가 불분명한 주소와 첨부파일을 열지 말라고 안내했다.",
-      "note": "개인 문의와 피해 접수 전담 창구를 운영한다.",
-      "confidence": "press_only"
+      "note": "개인 문의와 피해 접수 전담 창구를 운영한다."
     },
     {
       "id": "korea_investment_savings",
@@ -3806,7 +3817,8 @@
       "limitation_earliest": "2029-12",
       "sources": [
         "https://www.sisajournal.com/news/articleView.html?idxno=397141",
-        "https://www.asiatoday.co.kr/kn/view.php?key=20261210010004363"
+        "https://www.asiatoday.co.kr/kn/view.php?key=20261210010004363",
+        "https://biz.heraldcorp.com/article/10965736"
       ],
       "review": "pending",
       "scope_note": "판매인 모바일 주문서비스에서 유출됐다. 주민번호는 유출되지 않았고, 카드번호와 계좌번호는 암호화됐거나 일부만 표시됐다고 한다.",
@@ -3936,7 +3948,7 @@
       "company": "NH투자증권",
       "disclosed": "2026-12",
       "audience": "mixed",
-      "size": "고객 2,919명(12월 1일 60명, 12월 4일 2,859명 추가). 임직원과 협력사 직원 5,042명은 별도다(보도).",
+      "size": "고객 2,919명(12월 1일 60명, 12월 4일 2,859명 추가)과 임직원, 협력사 직원 5,042명(보도)",
       "items": [
         "고객: 이름, 내부 고객관리번호",
         "추가분: 이름, 계좌번호, 계좌 종류",
@@ -4303,7 +4315,14 @@
       "audience": "customers",
       "size": "개인회원 약 570만 명, 가맹점회원 약 36만 명(회사 발표). 두 수치의 중복 여부는 확인 중이다.",
       "items": [
-        "고객별로 다름 (조회 페이지에서 본인 항목 확인)"
+        "생년월일",
+        "성별",
+        "국적",
+        "CI(연계정보)",
+        "이름(암호화)",
+        "주소(암호화)",
+        "휴대전화번호(암호화)",
+        "계좌번호(암호화)"
       ],
       "self_check": {
         "status": "login",
@@ -4312,6 +4331,13 @@
         "checked": "2026-12-10"
       },
       "notices": [
+        {
+          "channel": "문자 (Web발신)",
+          "sender": "[페이코]",
+          "date": "2026-12-08 무렵",
+          "opening": "[페이코] 개인정보 유출 사과 말씀드립니다. 안녕하세요. NHN페이코입니다. 당사 이용 인프라에 대한 외부 공격으로 고객님의 개인정보가 유출된 사실을 확인하였습니다.",
+          "basis": "user_post"
+        },
         {
           "channel": "홈페이지 공지",
           "sender": "페이코",
@@ -4322,19 +4348,22 @@
       ],
       "search": {
         "mail": [
-          "페이코 개인정보 유출"
+          "페이코 개인정보 유출",
+          "NHN페이코"
         ],
         "sms": [
-          "PAYCO 개인정보 유출"
+          "[페이코] 개인정보 유출 사과",
+          "1599-6361"
         ],
-        "basis": "suggested"
+        "basis": "notice_text"
       },
       "contact": "페이코 정보유출 전담 상담센터 1599-6361",
       "limitation_earliest": "2029-12",
       "sources": [
         "https://www.payco.com/cs/notice.nhn?opnLnk=5631",
         "https://oc.payco.com/payco/hc/notice/5631/",
-        "https://www.dailysecu.com/news/articleView.html?idxno=210077"
+        "https://www.dailysecu.com/news/articleView.html?idxno=210077",
+        "https://blog.naver.com/luminosus1122/224508784802"
       ],
       "review": "pending",
       "scope_note": "유출 항목은 모든 고객에게 같지 않다. 12월 8일부터 유출이 확인된 고객에게 문자로 항목, 예방, 구제 방법을 개별 안내한다. 로그인 정보(아이디, 비밀번호), 결제 비밀번호, 카드 정보는 유출 항목에 들어가지 않았고, 암호화된 정보는 암호화 상태로 유출됐다고 회사가 밝혔다.",
