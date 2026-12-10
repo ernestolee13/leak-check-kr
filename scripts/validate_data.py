@@ -31,7 +31,13 @@ FIRMS = ROOT / "data" / "firms.json"
 FIRM_STATUSES = {"open", "open_unconfirmed", "limited", "press_only", "closed"}
 CHECK_STATUSES = {"open", "login", "closed", "none", "unknown"}
 AUDIENCES = {"customers", "employees", "mixed"}
+PROGRESS_KINDS = {"investigation", "sanction", "criminal", "lawsuit", "judgment", "mediation", "compensation"}
+PROGRESS_DATE_RE = re.compile(r"^\d{4}-\d{2}(-\d{2})?$")
 REQUIRED_FIRM_KEYS = {"firm", "status", "upfront", "success_fee", "if_lost", "intake", "url", "quote", "checked"}
+# Proper nouns and quoted item names that happen to contain a banned word.
+PROPER_NOUNS = ["국가아동권리보장원", "추천 카드"]
+# Research-process wording that must not leak into public text.
+MEMO_RE = re.compile(r"미확인|확인하지 못|확인 못|찾지 못|검색 요약|보도가 옮긴|보도됐다|보도마다")
 # Anything that could look like we are paid per referral.
 TRACKING_PARAMS = re.compile(r"^(utm_|ref$|referral|aff|partner|recommend|invite)", re.I)
 # Words the plugin and data must not use about a firm (ranking, endorsement, outcome).
@@ -69,6 +75,28 @@ def check(cases: dict, firms: dict) -> list[str]:
             errs.append(f"cases/{cid}: self_check.checked must be YYYY-MM-DD")
         if "search" not in c or not isinstance(c["search"].get("mail"), list):
             errs.append(f"cases/{cid}: search.mail list missing")
+        for i, p in enumerate(c.get("progress", [])):
+            tag = f"cases/{cid}/progress[{i}]"
+            if p.get("kind") not in PROGRESS_KINDS:
+                errs.append(f"{tag}: kind must be one of {sorted(PROGRESS_KINDS)}")
+            if not PROGRESS_DATE_RE.match(p.get("date") or ""):
+                errs.append(f"{tag}: date must be YYYY-MM or YYYY-MM-DD")
+            if not (p.get("source") or "").startswith("https://"):
+                errs.append(f"{tag}: source must be an https URL")
+            if not p.get("text"):
+                errs.append(f"{tag}: text missing")
+        for u in list(c.get("sources") or []) + [sc.get("url") or ""] + [p.get("source") or "" for p in c.get("progress", [])]:
+            if u and not u.startswith("https://"):
+                errs.append(f"cases/{cid}: url must be https: {u}")
+            if u and any(TRACKING_PARAMS.match(k) for k in parse_qs(urlparse(u).query)):
+                errs.append(f"cases/{cid}: tracking params in url: {u}")
+        public = [c.get(k) or "" for k in ("size", "contact", "note", "scope_note", "fraud_warning")] + [sc.get("how") or ""] + list(c.get("items") or [])
+        public += [n.get("channel", "") + n.get("sender", "") for n in c.get("notices", [])] + [p.get("text", "") for p in c.get("progress", [])]
+        for s in public:
+            if MEMO_RE.search(s):
+                errs.append(f"cases/{cid}: research memo wording in public text: {s[:60]}")
+        if c.get("progress") and not DATE_RE.match(c.get("progress_checked") or ""):
+            errs.append(f"cases/{cid}: progress needs progress_checked YYYY-MM-DD")
 
     seen_cases = set()
     for block in firms["cases"]:
@@ -133,6 +161,8 @@ def check(cases: dict, firms: dict) -> list[str]:
         errs.append("firms.stale_after_days must be a positive int")
     for c in cases["cases"]:
         blob = json.dumps(c, ensure_ascii=False)
+        for name in PROPER_NOUNS:
+            blob = blob.replace(name, "")
         for w in BANNED_WORDS:
             if w in blob:
                 errs.append(f"cases/{c['id']}: banned word '{w}'")
@@ -140,6 +170,8 @@ def check(cases: dict, firms: dict) -> list[str]:
         if not f.exists():
             continue
         for n, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
+            for name in PROPER_NOUNS:
+                line = line.replace(name, "")
             hit = [w for w in BANNED_WORDS if w in line]
             if hit and not (hit == ["추천"] and ALLOW.search(line)) and not PROHIBITION.search(line):
                 errs.append(f"{f.name}:{n}: banned word {hit}")

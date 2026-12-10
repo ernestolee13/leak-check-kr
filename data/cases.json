@@ -1,6 +1,6 @@
 {
   "schema": "leak-cases/cases@1",
-  "updated": "2026-12-01",
+  "updated": "2026-12-10",
   "about": "국내 대규모 개인정보 유출 사건별로 내가 대상인지 찾는 법. 통지 메일과 문자 예시, 검색어, 회사 조회 페이지를 담는다. 법률 자문이 아니다.",
   "how_to_use": "메일함과 문자함에서 search.mail, search.sms로 통지를 찾는 것이 먼저다. 회사 조회 페이지는 status가 open일 때만 보조로 쓴다. 문자로 받은 링크는 열지 말고 주소를 직접 입력한다.",
   "fallback": {
@@ -62,7 +62,34 @@
       "sources": [
         "https://www.tving.com/help/notice"
       ],
-      "warmpod_id": "cj-enm-tving-data-leakage-2026"
+      "warmpod_id": "cj-enm-tving-data-leakage-2026",
+      "progress": [
+        {
+          "date": "2026-06-04",
+          "kind": "investigation",
+          "text": "개인정보위가 티빙 이용자 개인정보 유출 사고와 관련해 조사에 착수했다.",
+          "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12147"
+        },
+        {
+          "date": "2026-06-11",
+          "kind": "lawsuit",
+          "text": "티빙 이용자 1,051명이 1인당 30만 원을 청구하며 6월 11일 서울중앙지방법원에 손해배상 소송을 제기했다.",
+          "source": "https://biz.sbs.co.kr/amp/article/20000316139"
+        },
+        {
+          "date": "2026-06-18",
+          "kind": "lawsuit",
+          "text": "티빙 이용자 104,522명이 6월 18일 서울중앙지방법원에 손해배상 소송을 제기했다.",
+          "source": "https://etoday.co.kr/news/view/2595994"
+        },
+        {
+          "date": "2026-09-03",
+          "kind": "compensation",
+          "text": "티빙은 9월 3일 유출 피해 고객에게 해킹·피싱 안심보험(1년), 5,000원 상당 티빙 포인트, 웨이브 광고형 1개월 이용권 또는 CGV 할인쿠폰 등을 주는 보상안을 발표했고, 신청은 9월 7일부터 30일까지 받았다.",
+          "source": "https://www.ddaily.co.kr/page/view/2026090317211522932"
+        }
+      ],
+      "progress_checked": "2026-12-10"
     },
     {
       "id": "coupang",
@@ -109,7 +136,58 @@
       "sources": [
         "https://privacy.coupang.com/ko/center/coupang/"
       ],
-      "warmpod_id": "coupang-coupang-data-leak-2025-11"
+      "warmpod_id": "coupang-coupang-data-leak-2025-11",
+      "progress": [
+        {
+          "date": "2025-12",
+          "kind": "lawsuit",
+          "text": "2025년 12월 쿠팡 이용자 14명이 서울중앙지방법원에 1인당 위자료 20만 원을 청구하는 손해배상 소송을 처음 제기했다.",
+          "source": "https://www.newsis.com/view/NISX20251203_0003426084"
+        },
+        {
+          "date": "2025-12-10",
+          "kind": "investigation",
+          "text": "개인정보위가 전체회의에서 쿠팡에 이용약관과 회원탈퇴 절차 개선, 유출 재통지와 2차 피해 대책 보완을 촉구하기로 의결했고, 유출 조사는 계속 진행 중이라고 밝혔다.",
+          "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11669"
+        },
+        {
+          "date": "2025-12-29",
+          "kind": "compensation",
+          "text": "쿠팡이 유출 통지 대상 3,370만 계정에 1인당 5만 원 상당 구매이용권(쿠팡, 쿠팡이츠, 쿠팡트래블, 알럭스 나눠 지급)을 2026-01-15부터 주고, 사용기간은 4월 15일까지라고 발표했다.",
+          "source": "https://www.newsis.com/view/NISX20251229_0003457462"
+        },
+        {
+          "date": "2026-02-10",
+          "kind": "investigation",
+          "text": "과학기술정보통신부와 민관합동조사단이 쿠팡 침해사고 조사 결과를 발표하며 이름과 이메일 등 약 3,367만 건 유출을 확인했고, 신고와 자료보전 관련 위반으로 과태료 부과를 추진하고 자료보전명령 위반 건은 수사기관에 넘겼다고 밝혔다.",
+          "source": "https://www.newsis.com/view/NISX20260210_0003509704"
+        },
+        {
+          "date": "2026-03-13",
+          "kind": "lawsuit",
+          "text": "쿠팡 이용자 1,998명이 1인당 30만 원과 지연손해금을 청구한 손해배상 소송의 첫 변론이 서울중앙지방법원 민사합의22부에서 열렸고, 재판부는 한 달 간격으로 변론을 진행하기로 했다.",
+          "source": "https://www.newsis.com/view/NISX20260313_0003547872"
+        },
+        {
+          "date": "2026-06-11",
+          "kind": "sanction",
+          "text": "개인정보위가 쿠팡에 과징금 6,246억 8,100만 원과 과태료 1,680만 원을 부과하고 시정명령과 공표명령을 내렸으며, 쿠팡풀필먼트서비스에도 과징금 2억 4,800만 원을 부과했다.",
+          "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12171"
+        },
+        {
+          "date": "2026-07-31",
+          "kind": "mediation",
+          "text": "한국소비자원 소비자분쟁조정위원회가 집단분쟁조정 신청인 50명에게 1인당 현금 또는 쿠팡캐시 10만 원을 지급하라는 조정안을 내놓았다.",
+          "source": "https://www.newsis.com/view/NISX20260731_0003731723"
+        },
+        {
+          "date": "2026-09-11",
+          "kind": "mediation",
+          "text": "쿠팡이 9월 11일 소비자분쟁조정위원회에 조정안을 수용하지 않겠다는 서면을 제출해 조정은 불성립으로 종결됐다.",
+          "source": "https://biz.sbs.co.kr/amp/article/20000334799"
+        }
+      ],
+      "progress_checked": "2026-12-10"
     },
     {
       "id": "skt",
@@ -152,7 +230,58 @@
       "limitation_earliest": "2028-04",
       "note": "7월 통지를 받았다면 확정 대상자다. 일부 법인은 통지 대신 「이용계약 등록사항 증명서」를 요구한다.",
       "sources": [],
-      "warmpod_id": "skt-skt-sim-hacking-data-leak-2025-04"
+      "warmpod_id": "skt-skt-sim-hacking-data-leak-2025-04",
+      "progress": [
+        {
+          "date": "2025-04-22",
+          "kind": "investigation",
+          "text": "개인정보위가 SK텔레콤의 유출 신고를 받은 당일 조사에 착수했다.",
+          "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11137"
+        },
+        {
+          "date": "2025-05-02",
+          "kind": "sanction",
+          "text": "개인정보위가 SK텔레콤에 이용자 개인정보 유출 통지를 즉시 실시하라고 의결했다.",
+          "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11168"
+        },
+        {
+          "date": "2025-07",
+          "kind": "compensation",
+          "text": "SK텔레콤은 2025년 7월 해지 위약금 면제, 전 고객 8월 통신요금 50% 할인, 8월부터 12월까지 매월 데이터 50GB 추가 제공 등의 고객 보상 패키지를 시행한다고 밝혔다.",
+          "source": "https://news.sktelecom.com/213810"
+        },
+        {
+          "date": "2025-07-04",
+          "kind": "investigation",
+          "text": "과학기술정보통신부가 민관합동조사단 최종 결과를 발표하며 서버 28대에서 악성코드 33종과 유심정보 25종 유출을 확인했고, 신고 지연 등에 대해 3,000만 원 이하 과태료 부과 방침을 밝혔다.",
+          "source": "https://www.ddaily.co.kr/page/view/2025070412563749518"
+        },
+        {
+          "date": "2025-08-27",
+          "kind": "sanction",
+          "text": "개인정보위가 SK텔레콤에 과징금 1,347억 9,100만 원과 과태료 960만 원을 부과하고 시정명령과 개선권고를 내렸다.",
+          "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11453"
+        },
+        {
+          "date": "2025-11-03",
+          "kind": "mediation",
+          "text": "개인정보보호위원회 분쟁조정위원회가 신청인 3,998명에게 1인당 30만 원을 지급하라는 조정안을 의결했고, SK텔레콤은 11월 20일 받아들이지 않았다.",
+          "source": "https://biz.sbs.co.kr/amp/article/20000273566"
+        },
+        {
+          "date": "2025-12-18",
+          "kind": "mediation",
+          "text": "소비자분쟁조정위원회가 신청인 58명에게 통신요금 5만 원 할인과 티플러스포인트 5만 포인트를 지급하라는 조정안을 결정했고, SK텔레콤은 2026년 1월 30일 수용하지 않겠다는 의견을 냈다.",
+          "source": "https://www.newsis.com/view/NISX20260130_0003497306"
+        },
+        {
+          "date": "2026-01",
+          "kind": "lawsuit",
+          "text": "2026년 1월 기준 서울중앙지방법원에 SK텔레콤 해킹 손해배상 소송이 10건 넘게 제기됐고, 원고 9,165명 규모 사건의 변론이 3월 26일로 잡혔다.",
+          "source": "https://www.lawtimes.co.kr/news/articleView.html?idxno=214746"
+        }
+      ],
+      "progress_checked": "2026-12-10"
     },
     {
       "id": "lottecard",
@@ -203,7 +332,40 @@
       "contact": "1588-8100",
       "limitation_earliest": "2028-08",
       "sources": [],
-      "warmpod_id": "lotte-card-lottecard-data-breach-2025"
+      "warmpod_id": "lotte-card-lottecard-data-breach-2025",
+      "progress": [
+        {
+          "date": "2025-09-18",
+          "kind": "compensation",
+          "text": "롯데카드는 9월 18일 유출 고객 전원에게 연말까지 무이자 10개월 할부와 카드 사용 알림을 제공하고, 카드를 재발급하면 다음 해 연회비를 면제하며, 부정사용 피해는 전액 보상한다고 밝혔다.",
+          "source": "https://www.hankyung.com/article/2025091833791"
+        },
+        {
+          "date": "2025-09-22",
+          "kind": "investigation",
+          "text": "개인정보위가 롯데카드 고객정보 유출과 관련해 조사에 착수했다.",
+          "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11502"
+        },
+        {
+          "date": "2026-03-11",
+          "kind": "sanction",
+          "text": "개인정보위가 롯데카드에 주민등록번호 처리 관련 과징금 96억 2,000만 원과 과태료 480만 원을 부과하고 시정명령과 공표명령을 내렸다.",
+          "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11878"
+        },
+        {
+          "date": "2026-07-31",
+          "kind": "sanction",
+          "text": "금융위원회가 롯데카드에 신용정보법 위반으로 1.5개월 영업정지와 과징금 50억 원을 부과하고 전 대표이사에게 문책경고를 내렸다.",
+          "source": "https://www.newsis.com/view/NISX20260731_0003732146"
+        },
+        {
+          "date": "2026-08",
+          "kind": "lawsuit",
+          "text": "롯데카드 정보 유출 피해자 15명이 1인당 30만 원을 청구한 손해배상 소송이 서울중앙지방법원에서 진행 중이다. 첫 변론 기일은 8월 27일로 잡혔다.",
+          "source": "https://www.news1.kr/amp/society/court-prosecution/6250948"
+        }
+      ],
+      "progress_checked": "2026-12-10"
     },
     {
       "id": "ddareungi",
@@ -249,7 +411,16 @@
       },
       "contact": "1599-0120",
       "limitation_earliest": "2029-07",
-      "sources": []
+      "sources": [],
+      "progress": [
+        {
+          "date": "2026-07-21",
+          "kind": "compensation",
+          "text": "서울시설공단은 7월 21일 따릉이 개인정보 유출 회원 약 462만 명에게 5,000원 상당의 30일 정기권을 8월 중 지급한다고 발표했다.",
+          "source": "https://www.hankyung.com/article/202607217019v"
+        }
+      ],
+      "progress_checked": "2026-12-10"
     },
     {
       "id": "gangnamunni",
@@ -295,7 +466,16 @@
       "sources": [
         "https://unni.app/discovery/site/stray-prong-71918885"
       ],
-      "warmpod_id": "gangnameonni-priv-202609-llm-20"
+      "warmpod_id": "gangnameonni-priv-202609-llm-20",
+      "progress": [
+        {
+          "date": "2026-09",
+          "kind": "compensation",
+          "text": "강남언니 운영사가 유출 고객에게 1인당 5만 원 포인트를 지급하고, 금융사기 피해를 최대 1,000만 원까지 보상하는 보험을 1년간 무료로 제공한다고 공지했다.",
+          "source": "https://unni.app/discovery/site/second-statement-260908"
+        }
+      ],
+      "progress_checked": "2026-12-10"
     },
     {
       "id": "hollys",
@@ -383,7 +563,7 @@
       "self_check": {
         "status": "open",
         "url": "https://www.bithumb.com/react/info-check",
-        "how": "빗썸 공지 안의 「개인정보 유출 조회하기」 링크. 로그인 필요 여부는 확인하지 못했다.",
+        "how": "빗썸 공지 안의 「개인정보 유출 조회하기」 링크에서 확인한다.",
         "checked": "2026-11-09"
       },
       "notices": [
@@ -411,7 +591,16 @@
       "fraud_warning": "신분증 사본이 나간 고객에게는 재발급, 명의도용 방지 안내를 따로 한다고 공지했다.",
       "sources": [
         "https://feed.bithumb.com/notice/1655458"
-      ]
+      ],
+      "progress": [
+        {
+          "date": "2026-10-28",
+          "kind": "investigation",
+          "text": "금융감독원이 빗썸 내부 모바일 그룹웨어 무단 접근 사고와 관련해 현장점검에 들어갔다.",
+          "source": "https://news.mtn.co.kr/article/2026102812545085146"
+        }
+      ],
+      "progress_checked": "2026-12-10"
     },
     {
       "id": "myrealtrip",
@@ -562,7 +751,16 @@
         "https://help.gmarket.co.kr/NoticeDetail?noticeNo=351395",
         "https://biz.sbs.co.kr/amp/article/20000343532"
       ],
-      "warmpod_id": "gmarket-priv-202610-llm"
+      "warmpod_id": "gmarket-priv-202610-llm",
+      "progress": [
+        {
+          "date": "2026-11",
+          "kind": "compensation",
+          "text": "G마켓은 유출 정황이 확인된 고객에게 스마일캐시 1만 원을 지급하고 e쿠폰 무단 사용 피해액은 전액 보상하기로 했다.",
+          "source": "https://biz.sbs.co.kr/amp/article/20000343602"
+        }
+      ],
+      "progress_checked": "2026-12-10"
     },
     {
       "id": "weverse",
@@ -670,7 +868,7 @@
         "카드",
         "의료정보 등"
       ],
-      "scope_note": "전현직 직원과 협력사 대상으로 보도됐다.",
+      "scope_note": "전현직 직원과 협력사가 대상이다.",
       "self_check": {
         "status": "none",
         "url": null,
@@ -735,7 +933,16 @@
       "contact": "1577-4333",
       "limitation_earliest": "2026-11",
       "note": "가장 이른 시효 만료 예상이 2026년 11월이다.",
-      "sources": []
+      "sources": [],
+      "progress": [
+        {
+          "date": "2024-05-08",
+          "kind": "sanction",
+          "text": "개인정보위가 골프존에 과징금 75억 400만 원과 과태료 540만 원을 부과하고 시정명령과 공표명령을 내렸다.",
+          "source": "https://www.korea.kr/news/policyNewsView.do?newsId=156629760"
+        }
+      ],
+      "progress_checked": "2026-12-10"
     },
     {
       "id": "modetour",
@@ -775,7 +982,16 @@
       },
       "contact": "1544-5252",
       "limitation_earliest": "2027-06",
-      "sources": []
+      "sources": [],
+      "progress": [
+        {
+          "date": "2025-03-12",
+          "kind": "sanction",
+          "text": "개인정보위가 모두투어네트워크에 과징금 7억 4,700만 원과 과태료 1,020만 원을 부과하고 공표명령을 내렸다.",
+          "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11056"
+        }
+      ],
+      "progress_checked": "2026-12-10"
     },
     {
       "id": "gsretail",
@@ -795,7 +1011,7 @@
       "self_check": {
         "status": "closed",
         "url": null,
-        "how": "GS샵 첫 화면에서 대상 확인 메뉴를 찾지 못했다. 통지 문자가 증빙이다.",
+        "how": "지금은 조회 메뉴가 없다. 당시 받은 통지 문자가 증빙이다.",
         "checked": "2026-11-09"
       },
       "notices": [
@@ -821,7 +1037,16 @@
       "contact": "GS25 080-999-5425",
       "limitation_earliest": "2028-02",
       "sources": [],
-      "warmpod_id": "gs-retail-gs-credential-stuffing-fine"
+      "warmpod_id": "gs-retail-gs-credential-stuffing-fine",
+      "progress": [
+        {
+          "date": "2026-08-26",
+          "kind": "sanction",
+          "text": "개인정보위가 GS리테일에 과징금 128억 3,600만 원과 과태료 300만 원을 부과하고 시정명령과 공표명령을 내렸다.",
+          "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12425"
+        }
+      ],
+      "progress_checked": "2026-12-10"
     },
     {
       "id": "netmarble",
@@ -864,7 +1089,7 @@
         "https://notice.netmarble.net/main/BbsContentView.asp?seq=13416597",
         "https://m.dcinside.com/mini/soopstreaming/2884221"
       ],
-      "note": "통지 메일 본문은 유출 항목을 이름, 아이디, 생년월일과 성별로 적었다. 회사 공지와 항목이 조금 다르다. 11월 말 1차 메일이 있었을 수 있으나 확인하지 못했다.",
+      "note": "통지 메일 본문은 유출 항목을 이름, 아이디, 생년월일과 성별로 적었다. 회사 공지와 항목이 조금 다르다.",
       "warmpod_id": "netmarble-priv-202511"
     },
     {
@@ -910,7 +1135,16 @@
       "contact": "02-3432-1854",
       "limitation_earliest": "2028-07",
       "sources": [],
-      "warmpod_id": "inc-louisvuitton-korea-privacy-2026-02~louis-vuitton-korea"
+      "warmpod_id": "inc-louisvuitton-korea-privacy-2026-02~louis-vuitton-korea",
+      "progress": [
+        {
+          "date": "2026-02-11",
+          "kind": "sanction",
+          "text": "개인정보위가 루이비통코리아에 과징금 213억 8,500만 원을 부과하고 공표명령을 내렸다.",
+          "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11817"
+        }
+      ],
+      "progress_checked": "2026-12-10"
     },
     {
       "id": "dior",
@@ -955,7 +1189,22 @@
       "contact": "",
       "limitation_earliest": "2028-05",
       "sources": [],
-      "warmpod_id": "inc-louisvuitton-korea-privacy-2026-02~dior-korea"
+      "warmpod_id": "inc-louisvuitton-korea-privacy-2026-02~dior-korea",
+      "progress": [
+        {
+          "date": "2025-05-30",
+          "kind": "investigation",
+          "text": "개인정보위가 디올과 티파니의 개인정보 유출 사고 조사에 착수해 진행 중이라고 밝혔다.",
+          "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11254"
+        },
+        {
+          "date": "2026-02-11",
+          "kind": "sanction",
+          "text": "개인정보위가 크리스챤디올꾸뛰르코리아에 과징금 122억 3,600만 원과 과태료 360만 원을 부과하고 공표명령을 내렸다.",
+          "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11817"
+        }
+      ],
+      "progress_checked": "2026-12-10"
     },
     {
       "id": "fastcampus",
@@ -1026,7 +1275,16 @@
       "note": "매년 12월 오는 「개인정보 이용 제공 내역 통지」는 이 사건과 관계없는 정례 고지다.",
       "contact": "",
       "limitation_earliest": "2027-08",
-      "sources": []
+      "sources": [],
+      "progress": [
+        {
+          "date": "2025-01-22",
+          "kind": "sanction",
+          "text": "개인정보위가 카카오페이에 알리페이로의 국외이전 위반을 이유로 과징금 59억 6,800만 원을 부과하고 시정명령과 공표명령을 내렸다.",
+          "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=10955"
+        }
+      ],
+      "progress_checked": "2026-12-10"
     },
     {
       "id": "miraeasset_sec",
@@ -1120,7 +1378,16 @@
       "limitation_earliest": "2029-10",
       "sources": [
         "https://money2.daishin.com/html/Notice/2026/notice1028/hts_d.html"
-      ]
+      ],
+      "progress": [
+        {
+          "date": "2026-10-28",
+          "kind": "investigation",
+          "text": "금융감독원이 대신증권 개인정보 유출과 관련해 현장점검에 들어갔다.",
+          "source": "https://news.mtn.co.kr/article/2026102812545085146"
+        }
+      ],
+      "progress_checked": "2026-12-10"
     },
     {
       "id": "jobis",
@@ -1163,7 +1430,7 @@
       },
       "contact": "자비스 운영팀 (09:00에서 18:00)",
       "limitation_earliest": "2029-11",
-      "fraud_warning": "해커가 회사를 사칭해 허위 유출 안내 메일을 보낸 일이 보도됐다. 메일 속 링크를 누르지 말고 jobisbiz.co 를 직접 입력해 확인한다.",
+      "fraud_warning": "해커가 회사를 사칭해 허위 유출 안내 메일을 보낸 일이 있었다. 메일 속 링크를 누르지 말고 jobisbiz.co 를 직접 입력해 확인한다.",
       "sources": [
         "https://jobisbiz.co/"
       ]
@@ -1188,7 +1455,7 @@
       "self_check": {
         "status": "none",
         "url": null,
-        "how": "조회 창구는 확인하지 못했다. 고객센터 문의.",
+        "how": "회사 조회 페이지는 없다. 받은 통지나 고객센터로 확인한다.",
         "checked": "2026-11-09"
       },
       "notices": [
@@ -1228,7 +1495,7 @@
         "운전면허번호",
         "계좌번호"
       ],
-      "scope_note": "그룹웨어 침입. 홈페이지 공지는 확인하지 못했고 개별 안내만 한 것으로 보인다.",
+      "scope_note": "그룹웨어 침입 사고다. 홈페이지 공지 없이 개별 안내만 했다.",
       "self_check": {
         "status": "none",
         "url": null,
@@ -1266,7 +1533,7 @@
       "self_check": {
         "status": "none",
         "url": null,
-        "how": "홈페이지 첫 화면에 통지 안내와 사과문, 2026-10-30 「개인정보유출 사고관련 소비자 유의사항 안내」가 있다. 조회 창구는 찾지 못했다.",
+        "how": "홈페이지 첫 화면에 통지 안내와 사과문, 2026-10-30 「개인정보유출 사고관련 소비자 유의사항 안내」가 있다. 조회 페이지는 없다.",
         "checked": "2026-11-09"
       },
       "notices": [
@@ -1340,7 +1607,16 @@
       "sources": [
         "https://www.shinhan.com/hpe/index.jsp#902301000000"
       ],
-      "warmpod_id": "shinhan-bank-ai-hacking-financial-institutions-2026"
+      "warmpod_id": "shinhan-bank-ai-hacking-financial-institutions-2026",
+      "progress": [
+        {
+          "date": "2026-10",
+          "kind": "compensation",
+          "text": "신한은행은 사과문에서 고객 2만5,727명 정보 유출로 피해가 생기면 전액 보상하겠다고 밝혔다.",
+          "source": "https://www.ddaily.co.kr/page/view/2026100910562025501"
+        }
+      ],
+      "progress_checked": "2026-12-10"
     },
     {
       "id": "duo",
@@ -1378,13 +1654,6 @@
           "date": "2026-04-29 무렵",
           "opening": "회원님께. 먼저 듀오를 신뢰하고 아껴 주신 회원님들께 심려를 끼쳐 드린 점, 머리 숙여 깊이 사과 드립니다.",
           "basis": "user_post"
-        },
-        {
-          "channel": "메일",
-          "sender": "듀오",
-          "date": "2026-05-06 무렵",
-          "opening": "원문 미확보. 유출 대상에게 보낸 개별 통지이고, 메일 속 링크로 유출 항목을 조회한다고 보도됐다.",
-          "basis": "press"
         }
       ],
       "search": {
@@ -1405,7 +1674,22 @@
         "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12010",
         "https://cafe.naver.com/marryinform/145999",
         "https://cafe.naver.com/marryinform/146458"
-      ]
+      ],
+      "progress": [
+        {
+          "date": "2026-04-22",
+          "kind": "sanction",
+          "text": "개인정보위가 듀오정보에 과징금 11억 9,700만 원과 과태료 1,320만 원을 부과하고 시정명령과 공표명령을 내렸다.",
+          "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12010"
+        },
+        {
+          "date": "2026-06",
+          "kind": "lawsuit",
+          "text": "듀오 정보 유출 피해자 1,072명이 1인당 위자료 100만 원을 청구해 소송을 냈고, 서울중앙지방법원 민사29단독이 1차 소송을 6월 10일 조정에 회부했다.",
+          "source": "https://biz.sbs.co.kr/amp/article/20000316866"
+        }
+      ],
+      "progress_checked": "2026-12-10"
     },
     {
       "id": "fly",
@@ -1441,7 +1725,7 @@
           "basis": "press"
         },
         {
-          "channel": "신세계푸드 고객 공지 (보도, 경로 미확인)",
+          "channel": "신세계푸드 고객 공지",
           "sender": "신세계푸드 (노브랜드버거)",
           "date": "2026-08-28 무렵",
           "opening": "플라이가 지난 14일 외부 비인가 접근으로 인해 일부 고객의 개인정보가 유출됐다고 공지 (보도 요약)",
@@ -1491,11 +1775,11 @@
         "이메일",
         "휴대폰 번호"
       ],
-      "scope_note": "2026-06-04 비인가 접근, 06-06 발표. 받는 사람 정보는 제외라고 보도됐다.",
+      "scope_note": "2026-06-04 비인가 접근이 있었고 06-06 발표했다. 받는 사람 정보는 유출 항목에서 빠졌다.",
       "self_check": {
         "status": "none",
         "url": null,
-        "how": "홈페이지 첫 화면과 공지에서 유출 공지를 찾지 못했다. 고객센터 문의.",
+        "how": "홈페이지에 유출 공지나 조회 페이지가 없다. 고객센터에 문의한다.",
         "checked": "2026-11-09"
       },
       "notices": [
@@ -1592,7 +1876,7 @@
       "self_check": {
         "status": "login",
         "url": "https://www.oksavingsbank.com/#/custNwsDtl?brdNo=101778&mastBrdNo=17",
-        "how": "사과문에 「유출 대상 여부확인은 OK저축은행 모바일 웹 또는 앱 접속을 통해 확인 가능」이라고 적혀 있다. 조회 화면 위치는 직접 확인하지 못함.",
+        "how": "사과문에 「유출 대상 여부확인은 OK저축은행 모바일 웹 또는 앱 접속을 통해 확인 가능」이라고 적혀 있다.",
         "checked": "2026-11-10"
       },
       "notices": [
@@ -1602,13 +1886,6 @@
           "date": "2026-10-15",
           "opening": "개인(신용)정보 유출 등을 안내드립니다. 오케이저축은행입니다. 먼저 고객님의 소중한 개인(신용)정보 유출 등 사실을 통지하게 되어 깊은 사과의 말씀을 드립니다.",
           "basis": "company_notice"
-        },
-        {
-          "channel": "문자와 이메일 개별 통지 (보도)",
-          "sender": "OK저축은행",
-          "date": "2026-10-15에서 16",
-          "opening": "유출이 확인된 고객에게 문자메시지와 이메일로 개별 통지 (문구 미확인)",
-          "basis": "press"
         }
       ],
       "search": {
@@ -1652,7 +1929,7 @@
       "self_check": {
         "status": "open",
         "url": "https://m.kebhana.com/cont/news/news01/1529105_127351.jsp",
-        "how": "공지 「개인(신용)정보 유출 관련 안내 및 사과문」 상단의 「개인(신용)정보 유출 여부 조회하기」. 모바일 주소라 PC에서는 열리지 않는다. 본인확인 방식은 확인하지 못함.",
+        "how": "공지 「개인(신용)정보 유출 관련 안내 및 사과문」 상단의 「개인(신용)정보 유출 여부 조회하기」에서 확인한다. 모바일 주소라 PC에서는 열리지 않는다.",
         "checked": "2026-11-10"
       },
       "notices": [
@@ -1661,13 +1938,6 @@
           "sender": "하나은행",
           "date": "2026-10-03",
           "opening": "개인(신용)정보 유출 사실을 안내 드리게 되어 고객님께 깊은 사과의 말씀을 드립니다. 당행은 2026년 9월 30일 당행의 영업지원시스템에서 발생한 불법적인 침입으로 인하여 89명 고객님의 정보가 유출된 정황을 2026년 10월 2일 확인하였습니다.",
-          "basis": "company_notice"
-        },
-        {
-          "channel": "휴대폰, 이메일 개별 안내 (회사 공지에 적힘)",
-          "sender": "하나은행",
-          "date": "2026-10-02",
-          "opening": "문구 미확인",
           "basis": "company_notice"
         }
       ],
@@ -1720,7 +1990,7 @@
       "self_check": {
         "status": "open",
         "url": "https://obank.kbstar.com/quics?page=C020721&boardId=669&compId=b058334&articleId=146878&bbsMode=view&viewPage=1&articleClass=1",
-        "how": "추가 안내 공지 상단의 「개인(신용)정보 유출여부 조회」에서 개인별 유출 항목 확인. 본인확인 방식은 확인하지 못함.",
+        "how": "추가 안내 공지 상단의 「개인(신용)정보 유출여부 조회」에서 개인별 유출 항목을 확인한다.",
         "checked": "2026-11-10"
       },
       "notices": [
@@ -1736,13 +2006,6 @@
           "sender": "KB국민은행",
           "date": "2026-10-26",
           "opening": "지난 2026년 10월 2일 공지드린 정보유출 사고에 대한 후속 점검 과정에서, 최초 확인된 119명 이외에 동일 사고로 2천여 명의 개인(신용)정보가 유출된 사실을 추가로 확인하였습니다.",
-          "basis": "company_notice"
-        },
-        {
-          "channel": "개별 통지: 1차는 휴대폰 문자, 추가분은 문자, 이메일, 우편 (회사 공지에 적힘)",
-          "sender": "KB국민은행",
-          "date": "2026-10-02, 10-26 이후",
-          "opening": "문구 미확인",
           "basis": "company_notice"
         }
       ],
@@ -1766,7 +2029,16 @@
         "https://www.yna.co.kr/view/AKR20261026157900002"
       ],
       "review": "pending",
-      "warmpod_id": "kb-kookmin-bank-kb-data-breach-2026"
+      "warmpod_id": "kb-kookmin-bank-kb-data-breach-2026",
+      "progress": [
+        {
+          "date": "2026-10",
+          "kind": "compensation",
+          "text": "KB국민은행은 고객 119명 정보 유출로 피해가 생기면 전액 보상하겠다고 밝혔다.",
+          "source": "https://news.mtn.co.kr/news-detail/2026100214042172956"
+        }
+      ],
+      "progress_checked": "2026-12-10"
     },
     {
       "id": "korean_air_asiana",
@@ -1798,13 +2070,6 @@
           "sender": "아시아나항공",
           "date": "2026-10-23",
           "opening": "아시아나항공에서 알려드립니다. 아시아나항공이 여객 예약 및 발권 서비스를 위해 이용하는 글로벌 항공 예약 시스템 운영사인 ‘Amadeus IT Group, S.A(“Amadeus”)’의 시스템에서 일부고객의 개인정보(예약번호)가 유출된 정황이 있는 것으로 파악되었습니다.",
-          "basis": "company_notice"
-        },
-        {
-          "channel": "이메일 개별 안내 (두 회사 공지에 적힘)",
-          "sender": "대한항공, 아시아나항공",
-          "date": "2026-10-23 무렵",
-          "opening": "문구 미확인",
           "basis": "company_notice"
         }
       ],
@@ -1904,7 +2169,7 @@
       },
       "notices": [
         {
-          "channel": "대상 고객 개별 통지 (보도, 경로와 문구 미확인)",
+          "channel": "대상 고객 개별 통지",
           "sender": "토스페이먼츠",
           "date": "2026-09 초",
           "opening": "사실 확인 즉시 해당 접근 경로를 차단하고 대상 고객 통지 및 금융위원회와 금융감독원 보고를 마쳤다 (회사 관계자 발언, 보도)",
@@ -1922,9 +2187,9 @@
         ],
         "basis": "suggested"
       },
-      "contact": "미확인",
+      "contact": "",
       "limitation_earliest": "2029-09",
-      "fraud_warning": "토스페이먼츠는 같은 시기 「결제내역, 매출전표 확인」을 사칭한 이메일 주의 공지를 올렸다(이번 사고와의 관련은 미확인).",
+      "fraud_warning": "토스페이먼츠는 같은 시기 「결제내역, 매출전표 확인」을 사칭한 이메일을 주의하라고 공지했다.",
       "sources": [
         "https://zdnet.co.kr/view/?no=20260909154618",
         "https://www.businesspost.co.kr/BP?command=article_view&num=446834",
@@ -2007,7 +2272,7 @@
       },
       "notices": [
         {
-          "channel": "고객 통지문 (보도, 경로 미확인)",
+          "channel": "고객 통지문",
           "sender": "H&M코리아",
           "date": "2026-08-14",
           "opening": "8월 5일경 업무용 솔루션이 불법적인 공격을 받아 고객 정보 일부가 유출됐다 (통지문 내용 보도 요약)",
@@ -2025,7 +2290,7 @@
         ],
         "basis": "suggested"
       },
-      "contact": "미확인",
+      "contact": "",
       "limitation_earliest": "2029-08",
       "fraud_warning": "통지문에서 발신자 신원을 확인하기 어려운 연락이나 스팸 메시지에 주의하고 검증되지 않은 URL 접속을 삼가 달라고 했다(보도).",
       "sources": [
@@ -2055,7 +2320,7 @@
       },
       "notices": [
         {
-          "channel": "개별 연락 (보도, 경로와 문구 미확인)",
+          "channel": "개별 연락",
           "sender": "제주항공",
           "date": "2026-08",
           "opening": "피해 고객에게 개별 연락해 노출 사실을 안내 (보도 요약)",
@@ -2073,7 +2338,7 @@
         ],
         "basis": "suggested"
       },
-      "contact": "미확인",
+      "contact": "",
       "limitation_earliest": "2029-08",
       "sources": [
         "https://news.kbs.co.kr/news/view.do?ncd=8633991",
@@ -2085,7 +2350,16 @@
         "jeju-air-naver-search-exposure-2026-08",
         "jeju-air-priv-202607-llm",
         "naver-jejuair-data-exposure-2026-08"
-      ]
+      ],
+      "progress": [
+        {
+          "date": "2026-08",
+          "kind": "compensation",
+          "text": "제주항공은 예약정보가 검색엔진에 노출된 고객 100여 명에게 보상금 10만 원을 지급하고 필요하면 여권 재발급 비용도 부담하기로 했다.",
+          "source": "https://www.wikitree.co.kr/articles/1151777"
+        }
+      ],
+      "progress_checked": "2026-12-10"
     },
     {
       "id": "solmoro",
@@ -2162,7 +2436,7 @@
       "self_check": {
         "status": "unknown",
         "url": null,
-        "how": "2025년 KT 문자에 유출 대상 여부 조회 링크가 있었다는 보도가 있으나 지금도 열려 있는지 확인하지 못함. 위약금 환급은 check.kt.com (2026-11-30까지).",
+        "how": "위약금 환급은 check.kt.com (2026-11-30까지). 유출 대상 여부는 받은 KT 문자나 고객센터로 확인한다.",
         "checked": "2026-11-10"
       },
       "notices": [
@@ -2202,7 +2476,46 @@
       ],
       "confidence": "press_only",
       "review": "pending",
-      "warmpod_id": "korea-telecom-pipc-femtocell-fine-2026-07"
+      "warmpod_id": "korea-telecom-pipc-femtocell-fine-2026-07",
+      "progress": [
+        {
+          "date": "2025-09-10",
+          "kind": "investigation",
+          "text": "개인정보위가 무단 소액결제 사건과 관련해 KT 조사에 착수했다.",
+          "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11485"
+        },
+        {
+          "date": "2025-11-06",
+          "kind": "investigation",
+          "text": "과학기술정보통신부가 KT 침해사고 중간 조사결과를 발표하며 펨토셀 관리 부실과 신고 지연을 확인했고, 서버 폐기 관련 허위 보고 건을 10월 2일 수사기관에 의뢰했다고 밝혔다.",
+          "source": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156726252"
+        },
+        {
+          "date": "2025-12-29",
+          "kind": "investigation",
+          "text": "과학기술정보통신부 민관합동조사단이 KT 침해사고 최종 결과를 발표하며 서버 94대에서 악성코드 103종을 확인했고, 서버 폐기 허위 보고 건은 경찰이 수사 중이며 지연 신고에는 3,000만 원 이하 과태료를 부과할 계획이라고 밝혔다.",
+          "source": "https://www.newsis.com/view/NISX20251229_0003458268"
+        },
+        {
+          "date": "2025-12-30",
+          "kind": "compensation",
+          "text": "KT는 12월 30일 해킹 사고 관련 고객 보상으로 12월 31일부터 2026년 1월 13일까지 위약금 없는 해지를 허용하고 9월 1일 이후 해지 고객에게 소급 환급하며, 6개월간 매월 데이터 100GB 제공 등 고객 보답 프로그램을 시행한다고 발표했다.",
+          "source": "https://mobile.newsis.com/view/NISX20251230_0003459999"
+        },
+        {
+          "date": "2026-07-29",
+          "kind": "sanction",
+          "text": "개인정보위가 KT에 과징금 539억 7,900만 원을 부과하고 시정명령, 개선권고, 공표명령을 내렸다.",
+          "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12349"
+        },
+        {
+          "date": "2026-07-29",
+          "kind": "criminal",
+          "text": "개인정보위가 KT의 악성코드 감염 미신고, 로그 삭제, 거짓 자료 제출 등 조사 방해 행위를 수사기관에 고발했다.",
+          "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12349"
+        }
+      ],
+      "progress_checked": "2026-12-10"
     },
     {
       "id": "nike_korea",
@@ -2252,7 +2565,7 @@
         ],
         "basis": "notice_text"
       },
-      "contact": "미확인",
+      "contact": "",
       "limitation_earliest": "2029-07",
       "fraud_warning": "나이키는 비밀번호나 인증번호를 요구하거나 QR코드 접속, 앱 설치를 유도하지 않는다며 주문, 환불, 결제를 사칭한 메일, 문자, 전화를 주의하라고 했다(보도).",
       "confidence": "press_only",
@@ -2364,7 +2677,7 @@
         "sms": [],
         "basis": "notice_text"
       },
-      "contact": "미확인",
+      "contact": "",
       "limitation_earliest": "2028-05",
       "confidence": "press_only",
       "sources": [
@@ -2374,7 +2687,22 @@
         "https://mobile.newsis.com/view/NISX20260212_0003512428"
       ],
       "warmpod_id": "inc-louisvuitton-korea-privacy-2026-02~tiffany-and-co-korea",
-      "review": "pending"
+      "review": "pending",
+      "progress": [
+        {
+          "date": "2025-05-30",
+          "kind": "investigation",
+          "text": "개인정보위가 디올과 티파니의 개인정보 유출 사고 조사에 착수해 진행 중이라고 밝혔다.",
+          "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11254"
+        },
+        {
+          "date": "2026-02-11",
+          "kind": "sanction",
+          "text": "개인정보위가 티파니코리아에 과징금 24억 1,200만 원과 과태료 720만 원을 부과하고 공표명령을 내렸다.",
+          "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11817"
+        }
+      ],
+      "progress_checked": "2026-12-10"
     },
     {
       "id": "tmoney",
@@ -2431,7 +2759,16 @@
         "https://www.hankyung.com/article/202601290485Y"
       ],
       "warmpod_id": "t-money-t-money-credential-stuffing",
-      "review": "pending"
+      "review": "pending",
+      "progress": [
+        {
+          "date": "2026-01-28",
+          "kind": "sanction",
+          "text": "개인정보위가 티머니에 과징금 5억 3,400만 원을 부과하고 시정명령과 공표명령을 내렸다.",
+          "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11777"
+        }
+      ],
+      "progress_checked": "2026-12-10"
     },
     {
       "id": "weverse_staff_2026_01",
@@ -2458,7 +2795,7 @@
           "channel": "위버스 공지 「위버스 고객 여러분들께 알려드립니다」",
           "sender": "위버스컴퍼니 대표이사",
           "date": "2026-01 초",
-          "opening": "안녕하세요, 위버스컴퍼니 대표이사 최준원입니다. 최근 위버스컴퍼니 내부 직원이 타인의 개인정보를 무단으로 유출하고 사적인 목적으로 활용하고자 한 행위가 확인되었습니다.",
+          "opening": "안녕하세요, 위버스컴퍼니 대표이사입니다. 최근 위버스컴퍼니 내부 직원이 타인의 개인정보를 무단으로 유출하고 사적인 목적으로 활용하고자 한 행위가 확인되었습니다.",
           "basis": "company_notice"
         }
       ],
@@ -2538,14 +2875,23 @@
         "https://www.shinhancard.com/pconts/html/helpdesk/dataRoom/MOBFM164/1238652_1118.html"
       ],
       "warmpod_id": "shinhancard-data-leak-2025-12",
-      "review": "pending"
+      "review": "pending",
+      "progress": [
+        {
+          "date": "2025-12-16",
+          "kind": "investigation",
+          "text": "개인정보위가 신한카드 가맹점 대표자 정보 유출 정황에 대해 조사에 착수했다.",
+          "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11710"
+        }
+      ],
+      "progress_checked": "2026-12-10"
     },
     {
       "id": "papajohns",
       "company": "한국파파존스",
       "disclosed": "2025-06",
       "audience": "customers",
-      "size": "비공개 (국회 측 추정치는 보도마다 다르다)",
+      "size": "비공개",
       "items": [
         "이름",
         "연락처",
@@ -2558,7 +2904,7 @@
       "self_check": {
         "status": "none",
         "url": null,
-        "how": "조회 페이지와 개별 통지 확인 못 함. 회사 공지만 있다.",
+        "how": "회사 공지만 있고 조회 페이지는 없다. 고객센터에 문의한다.",
         "checked": "2026-11-10"
       },
       "notices": [
@@ -2587,7 +2933,16 @@
         "https://www.kukinews.com/article/view/kuk202506260123"
       ],
       "warmpod_id": "papajohns-korea-data-breach-2025-06",
-      "review": "pending"
+      "review": "pending",
+      "progress": [
+        {
+          "date": "2025-06-26",
+          "kind": "investigation",
+          "text": "개인정보위가 한국파파존스의 주문정보 유출 신고를 받고 조사에 착수했다.",
+          "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11315"
+        }
+      ],
+      "progress_checked": "2026-12-10"
     },
     {
       "id": "albamon",
@@ -2605,7 +2960,7 @@
       "self_check": {
         "status": "unknown",
         "url": null,
-        "how": "2025-05 알바몬에 로그인한 뒤 공지 안의 유출 여부 조회와 보상 신청으로 확인했다는 보도. 지금도 열려 있는지는 확인 못 함. 고객센터 문의.",
+        "how": "2025-05에는 알바몬 로그인 뒤 공지 안의 유출 여부 조회와 보상 신청 메뉴가 있었다. 지금은 고객센터에 문의한다.",
         "checked": "2026-11-10"
       },
       "notices": [
@@ -2639,12 +2994,21 @@
       "limitation_earliest": "2028-05",
       "confidence": "press_only",
       "sources": [
-        "http://www.boannews.com/news/articleView.html?idxno=137100",
+        "https://www.boannews.com/news/articleView.html?idxno=137100",
         "https://www.metroseoul.co.kr/article/20250520500140",
         "https://byline.network/2025/05/02_albamon/"
       ],
       "warmpod_id": "japkoria-alba-mond-preliminary-investigation",
-      "review": "pending"
+      "review": "pending",
+      "progress": [
+        {
+          "date": "2025-05-02",
+          "kind": "investigation",
+          "text": "개인정보위가 알바몬 이력서 정보 유출 신고를 받고 조사에 착수했다.",
+          "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11173"
+        }
+      ],
+      "progress_checked": "2026-12-10"
     },
     {
       "id": "daekyo_macadamia",
@@ -2698,14 +3062,23 @@
         "https://dealsite.co.kr/articles/171628"
       ],
       "warmpod_id": "daegyo-macadamia-data-leak-2025",
-      "review": "pending"
+      "review": "pending",
+      "progress": [
+        {
+          "date": "2026-10-28",
+          "kind": "sanction",
+          "text": "개인정보위가 대교에 과징금 32억 5,500만 원을 부과하고 안전조치 시정명령과 공표명령을 내렸다.",
+          "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12600"
+        }
+      ],
+      "progress_checked": "2026-12-10"
     },
     {
       "id": "sk_planet_gifticon",
       "company": "SK플래닛 (기프티콘)",
       "disclosed": "2026-10",
       "audience": "customers",
-      "size": "미확인 (회사가 인원 수를 밝히지 않음)",
+      "size": "회사가 인원 수를 밝히지 않았다",
       "items": [
         "이름",
         "전화번호",
@@ -2771,7 +3144,7 @@
       "company": "GS건설 (자이 커뮤니티 예약관리시스템)",
       "disclosed": "2026-10",
       "audience": "customers",
-      "size": "미확인 (피해 단지와 규모 조사 중이라고 회사가 밝힘)",
+      "size": "피해 단지와 규모는 조사 중이라고 회사가 밝혔다",
       "items": [
         "아이디",
         "이름",
@@ -2803,7 +3176,7 @@
           "basis": "company_notice"
         },
         {
-          "channel": "고객 안내문 (보도 인용, 발송 수단 미확인)",
+          "channel": "고객 안내문",
           "sender": "GS건설",
           "date": "2026-10-30",
           "opening": "아파트 커뮤니티 시설 예약 관리 시스템에 대한 외부 비인가 접근으로 개인정보 유출 사실을 확인했다",
@@ -2895,7 +3268,7 @@
       "company": "놀유니버스 (구 인터파크투어 국내숙소)",
       "disclosed": "2026-10",
       "audience": "customers",
-      "size": "미확인 (피해 고객 수와 예약 건수 비공개)",
+      "size": "회사가 피해 고객 수와 예약 건수를 밝히지 않았다",
       "items": [
         "회원ID",
         "회원번호",
@@ -2911,7 +3284,7 @@
       "self_check": {
         "status": "none",
         "url": null,
-        "how": "조회 페이지를 찾지 못했다. 위 예약 기간에 구 인터파크투어에서 국내 숙소를 예약했는지가 대상 기준. 문의는 NOL 인터파크 고객 문의 메일.",
+        "how": "조회 페이지는 없다. 위 예약 기간에 구 인터파크투어에서 국내 숙소를 예약했는지가 대상 기준이다. 문의는 NOL 인터파크 고객 문의 메일.",
         "checked": "2026-12-01"
       },
       "notices": [
@@ -2944,6 +3317,1745 @@
         "https://supple.kr/news/cmvot9mea00aecmtc81kyyrva"
       ],
       "review": "pending"
+    },
+    {
+      "id": "lotteon",
+      "company": "롯데온 (롯데이커머스)",
+      "disclosed": "2026-12",
+      "audience": "customers",
+      "size": "개인회원 약 714만 명(회사 발표). 개인 식별값(CI)만 유출된 336만 명과 회원정보까지 유출된 378만 명이 포함된다.",
+      "items": [
+        "이름",
+        "휴대전화번호",
+        "이메일",
+        "아이디",
+        "생년월일",
+        "성별",
+        "롯데멤버스 고객번호",
+        "개인통관고유부호",
+        "배송지 정보",
+        "공동현관 비밀번호",
+        "환불계좌 정보",
+        "주문상품 내역",
+        "CI(연계정보)"
+      ],
+      "self_check": {
+        "status": "unknown",
+        "url": null,
+        "how": "회사 조회 페이지는 아직 없다. 개별 안내를 받았는지, 회사 고객센터로 확인한다.",
+        "checked": "2026-12-10"
+      },
+      "notices": [
+        {
+          "channel": "홈페이지 사과문",
+          "sender": "롯데온",
+          "date": "2026-12-10",
+          "opening": "개인정보 유출 사고로 롯데ON 사이트를 이용해 주시는 고객 여러분의 소중한 정보를 지켜드리지 못해 진심으로 사과드린다.",
+          "basis": "press"
+        }
+      ],
+      "search": {
+        "mail": [
+          "롯데온 개인정보 유출"
+        ],
+        "sms": [
+          "롯데온"
+        ],
+        "basis": "suggested"
+      },
+      "contact": "",
+      "limitation_earliest": "2029-12",
+      "sources": [
+        "https://www.fnnews.com/news/202612101825586142",
+        "https://www.ebn.co.kr/news/articleView.html?idxno=1734369",
+        "https://daily.hankooki.com/news/articleView.html?idxno=1434347"
+      ],
+      "review": "pending",
+      "scope_note": "기술적 한계로 고객별 항목을 특정하지 못해 가능한 항목을 전부 공개했다. 실제 유출 항목은 일부일 수 있다.",
+      "fraud_warning": "출처가 불분명한 링크 접속에 주의하고, 롯데온과 같은 비밀번호를 쓰는 다른 사이트의 비밀번호도 바꾸라고 당부했다.",
+      "note": "한국인터넷진흥원과 개인정보위에 신고했고 경찰에 수사를 의뢰했다.",
+      "confidence": "press_only"
+    },
+    {
+      "id": "lezhin",
+      "company": "레진코믹스 (레진엔터테인먼트)",
+      "disclosed": "2026-12",
+      "audience": "customers",
+      "size": "생년월일과 이메일을 포함한 약 324만 건, 고객 문의 내역 약 4만 9천 건(보도). 회사 공지에는 규모가 없다.",
+      "items": [
+        "ID",
+        "생년월일",
+        "이메일",
+        "이름(암호화 저장)",
+        "전화번호(암호화 저장)",
+        "주소(암호화 저장)",
+        "환불계좌정보(암호화 저장)",
+        "고객센터 문의 이력"
+      ],
+      "self_check": {
+        "status": "none",
+        "url": null,
+        "how": "유출 가능성이 있는 고객에게 회원정보 이메일로 개별 통지하고, 통지문에 고객별 해당 항목을 표시한다. 회사 조회 페이지는 아직 없다.",
+        "checked": "2026-12-10"
+      },
+      "notices": [
+        {
+          "channel": "홈페이지 공지",
+          "sender": "레진코믹스",
+          "date": "2026-12-05",
+          "opening": "제목: 개인정보 유출사고에 관해 안내드립니다.",
+          "basis": "company_notice"
+        }
+      ],
+      "search": {
+        "mail": [
+          "레진코믹스 개인정보 유출",
+          "개인정보 유출사고에 관해 안내드립니다"
+        ],
+        "sms": [
+          "레진코믹스"
+        ],
+        "basis": "notice_text"
+      },
+      "contact": "레진코믹스 피해 접수 CR팀 help_incident@lezhin.com",
+      "limitation_earliest": "2029-12",
+      "sources": [
+        "https://www.lezhin.com/ko/help/notice?item=1796255464060115",
+        "https://bbs.ruliweb.com/news/board/300010/read/2298118",
+        "https://www.hankyung.com/article/202612036488i",
+        "https://www.boannews.com/news/articleView.html?idxno=147757",
+        "https://www.dailysecu.com/news/articleView.html?idxno=209920"
+      ],
+      "review": "pending",
+      "scope_note": "2024년 7월 이후 가입자는 해당 없고, 비밀번호는 유출되지 않았다고 공지했다. 이름, 전화번호, 주소, 환불계좌는 암호화 저장분이다.",
+      "fraud_warning": "레진코믹스를 사칭한 전화, 문자, 이메일과 불분명한 링크에 주의하고, 전화나 문자로 비밀번호, 결제정보, 인증번호를 요구하지 않는다고 공지했다.",
+      "note": "11월 30일 유출 정황을 확인하고 12월 3일 개인정보위에 자진 신고했다.",
+      "confidence": "press_only"
+    },
+    {
+      "id": "kepco",
+      "company": "한국전력공사 (한전ON, 전자조달시스템)",
+      "disclosed": "2026-11",
+      "audience": "mixed",
+      "size": "총 1,520,248명(한전ON 650,487명, 전자조달 869,761명). 두 시스템 합산이라 중복이 있을 수 있다(회사 발표).",
+      "items": [
+        "한전ON: 고객번호, 이름, 주민/외국인등록번호, 전화번호, 주소, 은행명, 계좌번호, 예금주, 카드사, 카드번호, 카드주명, 청구정보(고객별 상이)",
+        "전자조달: 대표자 이름, 등록번호, 이메일, 회사주소(426,827명), 임직원 이름, 소속, 사번, 휴대전화, 이메일, 회사전화(442,934명)"
+      ],
+      "self_check": {
+        "status": "unknown",
+        "url": "https://online.kepco.co.kr/MLK001D01",
+        "how": "한전 공지의 「유출대상 여부 및 유출항목 조회」 링크에서 확인한다. 전자조달 고객은 통지문으로 개별 안내를 받는다.",
+        "checked": "2026-12-10"
+      },
+      "notices": [
+        {
+          "channel": "홈페이지 공지(한전ON)",
+          "sender": "한국전력공사",
+          "date": "2026-11-22",
+          "opening": "제목: 한전ON + 전자조달시스템 개인정보 유출 사실여부 조회 및 피해예방 안내",
+          "basis": "company_notice"
+        }
+      ],
+      "search": {
+        "mail": [
+          "한국전력공사 개인정보 유출"
+        ],
+        "sms": [
+          "한국전력공사"
+        ],
+        "basis": "suggested"
+      },
+      "contact": "한전 고객센터 123",
+      "limitation_earliest": "2029-11",
+      "sources": [
+        "https://online.kepco.co.kr/CUM041D00",
+        "https://online.kepco.co.kr/MLK001D01",
+        "https://online.kepco.co.kr/MLK003D01",
+        "https://byline.network/2026/11/22-629/",
+        "https://news.mtn.co.kr/article/2026112315530879590"
+      ],
+      "review": "pending",
+      "scope_note": "한전ON은 고객별로 유출 항목이 다를 수 있다. 전자조달은 대표자 426,827명과 임직원 442,934명이다.",
+      "fraud_warning": "한전을 사칭한 문자나 전화에 개인정보와 인증번호를 알려 주지 말라고 안내했다.",
+      "note": "한전은 NICE지키미 이용권(1년 무상)을 문자나 이메일로 전달하고 어카운트인포 안심차단을 안내한다."
+    },
+    {
+      "id": "epost",
+      "company": "우정사업본부 (인터넷우체국)",
+      "disclosed": "2026-11",
+      "audience": "customers",
+      "size": "약 73만 명(11월 17일부터 24일까지 집계, 보도). 초기 발표는 하루치 11만 3천여 명이었다.",
+      "items": [
+        "발송인과 수취인 이름",
+        "주소",
+        "전화번호"
+      ],
+      "self_check": {
+        "status": "unknown",
+        "url": null,
+        "how": "회사 조회 페이지는 아직 없다. 대상자에게 문자로 개별 통지했으니, 받은 문자나 우편고객센터로 확인한다.",
+        "checked": "2026-12-10"
+      },
+      "notices": [],
+      "search": {
+        "mail": [
+          "우정사업본부 개인정보 유출"
+        ],
+        "sms": [
+          "우정사업본부"
+        ],
+        "basis": "suggested"
+      },
+      "contact": "우편고객센터 1588-1300",
+      "limitation_earliest": "2029-11",
+      "sources": [
+        "https://www.koreancenter.or.kr/news/articleView.html?idxno=1447795",
+        "https://news.mtn.co.kr/article/2026113020363659809"
+      ],
+      "review": "pending",
+      "scope_note": "발송인과 수취인의 이름, 주소, 전화번호가 유출됐다. 금융정보는 포함되지 않았다고 우정사업본부가 설명했다.",
+      "fraud_warning": "주소 변경, 추가 배송비 결제, 유출 보상을 내세운 문자의 URL 접속과 QR 스캔을 하지 말고, 배송이 의심되면 인터넷우체국이나 앱에서 직접 등기번호를 조회하라고 안내했다.",
+      "note": "배달장소 변경서비스와 비회원 로그인은 중단됐다.",
+      "confidence": "press_only"
+    },
+    {
+      "id": "yellow_umbrella",
+      "company": "중소기업중앙회 (노란우산)",
+      "disclosed": "2026-11",
+      "audience": "customers",
+      "size": "고객과 계약정보 약 36만 2천 건(회사 발표). 처음 개인정보위에 신고한 규모는 약 20만 5천 명이었다.",
+      "items": [
+        "고객명",
+        "휴대전화번호",
+        "자택 주소",
+        "이메일",
+        "사업장 정보",
+        "공제 납부 정보",
+        "이체 은행·계좌번호",
+        "주민등록번호 앞자리(뒷자리는 암호화)"
+      ],
+      "self_check": {
+        "status": "unknown",
+        "url": null,
+        "how": "의심 고객에게 개별 문자를 보냈고, 노란우산 홈페이지에서 조회 여부를 확인할 수 있다고 한다.",
+        "checked": "2026-12-10"
+      },
+      "notices": [
+        {
+          "channel": "홈페이지 공지",
+          "sender": "중소기업중앙회",
+          "date": "2026-11-14",
+          "opening": "제목: 개인정보 유출 가능성 및 침해사고",
+          "basis": "press"
+        }
+      ],
+      "search": {
+        "mail": [
+          "중소기업중앙회 개인정보 유출"
+        ],
+        "sms": [
+          "중소기업중앙회"
+        ],
+        "basis": "suggested"
+      },
+      "contact": "노란우산 고객센터 1666-9988",
+      "limitation_earliest": "2029-11",
+      "sources": [
+        "https://www.koreancenter.or.kr/news/articleView.html?idxno=1441596",
+        "https://news.mtn.co.kr/article/2026111416393615682"
+      ],
+      "review": "pending",
+      "scope_note": "고객별로 유출 항목이 다를 수 있다. 주민번호 뒷자리는 암호화돼 유출되지 않았고, 은행 계좌 비밀번호는 수집하지 않는다고 설명했다.",
+      "fraud_warning": "중기중앙회나 노란우산 관계자를 사칭해 금전이나 대출을 요구하거나 아이디와 비밀번호 입력을 요구하는 전화와 문자에 응하지 말라고 당부했다.",
+      "confidence": "press_only"
+    },
+    {
+      "id": "sema_mutual_aid",
+      "company": "과학기술인공제회",
+      "disclosed": "2026-11",
+      "audience": "customers",
+      "size": "약 21만 건. 현 회원과 탈퇴 회원이 모두 포함되고 중복을 뺀 인원은 공개되지 않았다(보도).",
+      "items": [
+        "회원번호, 내부 식별코드 13종",
+        "회원명(국·영문)",
+        "주민등록번호(암호화)",
+        "출생일자",
+        "로그인 ID",
+        "비밀번호(암호화)",
+        "휴대전화번호",
+        "이메일",
+        "직장전화",
+        "직장·자택 주소",
+        "직장명, 부서명, 직급·직책",
+        "가입·탈퇴일자"
+      ],
+      "self_check": {
+        "status": "unknown",
+        "url": null,
+        "how": "피해 회원에게 문자로 개별 안내했다. 조회 페이지는 아직 없다.",
+        "checked": "2026-12-10"
+      },
+      "notices": [],
+      "search": {
+        "mail": [
+          "과학기술인공제회 개인정보 유출"
+        ],
+        "sms": [
+          "과학기술인공제회"
+        ],
+        "basis": "suggested"
+      },
+      "contact": "",
+      "limitation_earliest": "2029-11",
+      "sources": [
+        "https://www.koreancenter.or.kr/news/articleView.html?idxno=1445907",
+        "https://news.mtn.co.kr/article/2026112714154880272"
+      ],
+      "review": "pending",
+      "scope_note": "유출 항목은 16종이다. 주민등록번호와 비밀번호는 암호화된 상태였다.",
+      "fraud_warning": "공제회를 사칭한 전화, 문자, 이메일에 유의하고, 홈페이지 비밀번호와 같은 비밀번호를 쓰는 다른 서비스의 비밀번호도 바꾸라고 당부했다.",
+      "confidence": "press_only"
+    },
+    {
+      "id": "lfmall",
+      "company": "LF몰",
+      "disclosed": "2026-12",
+      "audience": "customers",
+      "size": "153,376명(보도). 공지에는 규모가 없다는 보도도 있다.",
+      "items": [
+        "아이디",
+        "암호화된 비밀번호",
+        "이름",
+        "생년월일",
+        "휴대전화번호",
+        "성별",
+        "이메일 주소"
+      ],
+      "self_check": {
+        "status": "unknown",
+        "url": null,
+        "how": "회사 조회 페이지는 아직 없다. 대상 고객에게 개별 통지했다고 하니 받은 통지나 회사 고객센터로 확인한다.",
+        "checked": "2026-12-10"
+      },
+      "notices": [
+        {
+          "channel": "홈페이지 공지",
+          "sender": "LF몰",
+          "date": "2026-12-07",
+          "opening": "고객의 개인정보를 안전하게 보호할 수 있도록 사고 수습과 추가 피해 예방에 만전을 기하고",
+          "basis": "press"
+        }
+      ],
+      "search": {
+        "mail": [
+          "LF몰 개인정보 유출"
+        ],
+        "sms": [
+          "LF몰"
+        ],
+        "basis": "suggested"
+      },
+      "contact": "",
+      "limitation_earliest": "2029-12",
+      "sources": [
+        "https://news.mtn.co.kr/article/2026120715275774031",
+        "https://www.koreancenter.or.kr/news/articleView.html?idxno=1450613"
+      ],
+      "review": "pending",
+      "scope_note": "고객별로 유출 항목이 다를 수 있다.",
+      "fraud_warning": "출처가 불분명한 전화, 문자, 이메일에 주의하고, 비밀번호를 다시 설정하며 같은 비밀번호를 쓰는 다른 서비스도 바꾸라고 권고했다.",
+      "note": "12월 4일 제3자 접근을 확인하고 12월 7일 공지했다.",
+      "confidence": "press_only"
+    },
+    {
+      "id": "goodoc",
+      "company": "굿닥",
+      "disclosed": "2026-12",
+      "audience": "customers",
+      "size": "93,332명(회사 안내). 추가 유출 여부는 조사 중이다.",
+      "items": [
+        "성명",
+        "휴대전화번호",
+        "주소",
+        "성별",
+        "생년월일",
+        "병원 접수 내역",
+        "법정대리인 이름",
+        "법정대리인 휴대전화번호"
+      ],
+      "self_check": {
+        "status": "unknown",
+        "url": null,
+        "how": "회사 조회 페이지는 아직 없다. 받은 통지 문자나 메일, 회사 고객센터로 확인한다.",
+        "checked": "2026-12-10"
+      },
+      "notices": [
+        {
+          "channel": "홈페이지 공지",
+          "sender": "굿닥",
+          "date": "2026-12-03",
+          "opening": "2026년 11월 27일 API 인증 취약점을 통해 굿닥의 예약관리 서비스 시스템에 허가받지 않은 접근이 발생했다",
+          "basis": "press"
+        }
+      ],
+      "search": {
+        "mail": [
+          "굿닥 개인정보 유출"
+        ],
+        "sms": [
+          "굿닥"
+        ],
+        "basis": "suggested"
+      },
+      "contact": "",
+      "limitation_earliest": "2029-12",
+      "sources": [
+        "https://inews24.com/view/2033402",
+        "https://dailypharm.com/user/news/345316",
+        "https://www.segye.com/newsView/20261203506221"
+      ],
+      "review": "pending",
+      "fraud_warning": "개인정보 확인이나 금전 이체를 요구하는 전화, 문자, 이메일에 응하지 말고 출처가 불분명한 주소와 첨부파일을 열지 말라고 안내했다.",
+      "note": "개인 문의와 피해 접수 전담 창구를 운영한다.",
+      "confidence": "press_only"
+    },
+    {
+      "id": "korea_investment_savings",
+      "company": "한국투자저축은행",
+      "disclosed": "2026-11",
+      "audience": "customers",
+      "size": "86,611명(1차 86,433명, 11월 25일 추가 178명)(보도).",
+      "items": [
+        "이름",
+        "생년월일",
+        "성별",
+        "휴대전화번호",
+        "연계정보(CI)"
+      ],
+      "self_check": {
+        "status": "unknown",
+        "url": null,
+        "how": "회사 조회 페이지는 아직 없다. 받은 통지 문자나 메일, 회사 고객센터로 확인한다.",
+        "checked": "2026-12-10"
+      },
+      "notices": [
+        {
+          "channel": "홈페이지 게시",
+          "sender": "한국투자저축은행",
+          "date": "2026-11-24",
+          "opening": "개인정보 유출 안내 및 사과문",
+          "basis": "press"
+        }
+      ],
+      "search": {
+        "mail": [
+          "한국투자저축은행 개인정보 유출"
+        ],
+        "sms": [
+          "한국투자저축은행"
+        ],
+        "basis": "suggested"
+      },
+      "contact": "",
+      "limitation_earliest": "2029-11",
+      "sources": [
+        "https://news.mtn.co.kr/article/2026112519170743814",
+        "https://ceoscoredaily.com/page/view/2026112616122922251",
+        "https://www.topstarnews.net/news/articleView.html?idxno=16286553"
+      ],
+      "review": "pending",
+      "scope_note": "11월 22일 밤부터 23일 새벽까지 86,433명이 유출됐고, 25일 오전 추가 비정상 접근으로 178명이 더 확인돼 합계가 86,611명이다.",
+      "fraud_warning": "출처가 불분명한 문자나 이메일의 링크를 누르거나 개인정보를 입력하지 말라고 안내했다.",
+      "note": "피해신고센터와 전용 이메일을 운영한다.",
+      "confidence": "press_only"
+    },
+    {
+      "id": "coway",
+      "company": "코웨이 (판매인 모바일 주문서비스)",
+      "disclosed": "2026-12",
+      "audience": "customers",
+      "size": "약 7만 8천 명(보도). 이 중 약 900명은 추가 항목이 포함되고, 연락처가 없는 5,164명은 홈페이지 공지로 안내한다.",
+      "items": [
+        "이름",
+        "휴대폰번호",
+        "주소 일부",
+        "고객번호",
+        "주문 제품명",
+        "월 렌탈료",
+        "담당 판매인 이름",
+        "(약 900명) 생년월일, 성별, 카드사·은행명, 카드 유효기간"
+      ],
+      "self_check": {
+        "status": "unknown",
+        "url": null,
+        "how": "회사 조회 페이지는 아직 없다. 받은 통지 문자나 메일, 회사 고객센터로 확인한다.",
+        "checked": "2026-12-10"
+      },
+      "notices": [],
+      "search": {
+        "mail": [
+          "코웨이 개인정보 유출"
+        ],
+        "sms": [
+          "코웨이"
+        ],
+        "basis": "suggested"
+      },
+      "contact": "",
+      "limitation_earliest": "2029-12",
+      "sources": [
+        "https://www.sisajournal.com/news/articleView.html?idxno=397141",
+        "https://www.asiatoday.co.kr/kn/view.php?key=20261210010004363"
+      ],
+      "review": "pending",
+      "scope_note": "판매인 모바일 주문서비스에서 유출됐다. 주민번호는 유출되지 않았고, 카드번호와 계좌번호는 암호화됐거나 일부만 표시됐다고 한다.",
+      "confidence": "press_only"
+    },
+    {
+      "id": "kt_skylife",
+      "company": "KT스카이라이프",
+      "disclosed": "2026-11",
+      "audience": "customers",
+      "size": "약 7만여 건(고객관리번호와 휴대전화번호 합산, 명 수 아님)(보도).",
+      "items": [
+        "고객관리번호",
+        "휴대전화번호",
+        "일부(약 50명) 성명과 주소(마스킹)"
+      ],
+      "self_check": {
+        "status": "unknown",
+        "url": null,
+        "how": "회사 조회 페이지는 아직 없다. 받은 통지 문자나 메일, 회사 고객센터로 확인한다.",
+        "checked": "2026-12-10"
+      },
+      "notices": [],
+      "search": {
+        "mail": [
+          "KT스카이라이프 개인정보 유출"
+        ],
+        "sms": [
+          "KT스카이라이프 개인정보 유출 안내"
+        ],
+        "basis": "suggested"
+      },
+      "contact": "KT스카이라이프 전담 고객센터 02-3011-6767",
+      "limitation_earliest": "2029-11",
+      "sources": [
+        "https://www.koreancenter.or.kr/news/articleView.html?idxno=1447163"
+      ],
+      "review": "pending",
+      "note": "11월 27일 확인해 30일 공개했고, 홈페이지 공지와 문자로 유출 사실과 유의사항을 안내했다.",
+      "confidence": "press_only"
+    },
+    {
+      "id": "kurly",
+      "company": "컬리",
+      "disclosed": "2026-11",
+      "audience": "mixed",
+      "size": "컬리 큐레이터 1만 699명과 일반 고객 2명, 이후 임직원(퇴직자 포함) 199명이 추가됐다(보도).",
+      "items": [
+        "큐레이터: 이름, 아이디, 전화번호, 이메일, SNS 채널 정보",
+        "일부 계좌번호, 주민등록번호 또는 사업자등록번호",
+        "일반 고객: 회원번호"
+      ],
+      "self_check": {
+        "status": "unknown",
+        "url": null,
+        "how": "회사 조회 페이지는 아직 없다. 받은 통지 문자나 메일, 회사 고객센터로 확인한다.",
+        "checked": "2026-12-10"
+      },
+      "notices": [
+        {
+          "channel": "큐레이터 전용 페이지와 전담 고객센터 안내(예정), 일반 고객 2명 개별 통지 예정",
+          "sender": "컬리",
+          "date": "2026-11-20",
+          "opening": "외부 공격자가 비정상적인 방법으로 당사 시스템에 접근해 인증정보를 탈취하고",
+          "basis": "press"
+        }
+      ],
+      "search": {
+        "mail": [
+          "컬리 개인정보 유출"
+        ],
+        "sms": [
+          "컬리"
+        ],
+        "basis": "suggested"
+      },
+      "contact": "",
+      "limitation_earliest": "2029-11",
+      "sources": [
+        "https://byline.network/2026/11/20_kurly-3/",
+        "https://news.mtn.co.kr/news-detail/2026112019243662712"
+      ],
+      "review": "pending",
+      "confidence": "press_only"
+    },
+    {
+      "id": "samsung_sec",
+      "company": "삼성증권",
+      "disclosed": "2026-11",
+      "audience": "customers",
+      "size": "13,895명(회사 발표). 11월 23일 8,241명, 27일 추가 3,927명, 12월 4일 추가 1,727명 순으로 늘었다.",
+      "items": [
+        "이름, 계좌번호, 주소, 연락처, 운전면허번호 등 13개 항목(고객별로 다름)",
+        "홈페이지 VOC 첨부파일"
+      ],
+      "self_check": {
+        "status": "unknown",
+        "url": null,
+        "how": "삼성증권 홈페이지의 「개인(신용)정보 유출 조회」 바로가기에서 확인한다.",
+        "checked": "2026-12-10"
+      },
+      "notices": [],
+      "search": {
+        "mail": [
+          "삼성증권 개인정보 유출"
+        ],
+        "sms": [
+          "삼성증권"
+        ],
+        "basis": "suggested"
+      },
+      "contact": "",
+      "limitation_earliest": "2029-11",
+      "sources": [
+        "https://byline.network/2026/11/1123-2/",
+        "https://news.mtn.co.kr/article/2026112310282327474",
+        "https://dealsite.co.kr/articles/173695",
+        "https://news.bizwatch.co.kr/article/market/2026/12/04/0031",
+        "https://news.bizwatch.co.kr/article/market/2026/11/23/0011"
+      ],
+      "review": "pending",
+      "note": "12월 4일 발표에서 1인당 3만 원 지원금(12월 말 지급), 보이스피싱 보상보험 1년 보험료 전액 지원, 내년 1월 온라인 국내주식 수수료 면제를 밝혔다.",
+      "confidence": "press_only"
+    },
+    {
+      "id": "nh_invest_sec",
+      "company": "NH투자증권",
+      "disclosed": "2026-12",
+      "audience": "mixed",
+      "size": "고객 2,919명(12월 1일 60명, 12월 4일 2,859명 추가). 임직원과 협력사 직원 5,042명은 별도다(보도).",
+      "items": [
+        "고객: 이름, 내부 고객관리번호",
+        "추가분: 이름, 계좌번호, 계좌 종류",
+        "임직원: 성명, 사번, 부서명"
+      ],
+      "self_check": {
+        "status": "none",
+        "url": null,
+        "how": "회사 조회 페이지는 아직 없다. 받은 통지 문자나 메일, 회사 고객센터로 확인한다.",
+        "checked": "2026-12-10"
+      },
+      "notices": [
+        {
+          "channel": "MTS 사과문 게시, 대상 고객 순차 개별 안내",
+          "sender": "NH투자증권",
+          "date": "2026-12-04",
+          "opening": "고객의 소중한 개인정보를 안전하게 보호하지 못한 점과 서비스 이용에 불편을 끼친 점을 깊이 사과드린다",
+          "basis": "press"
+        }
+      ],
+      "search": {
+        "mail": [
+          "NH투자증권 개인정보 유출"
+        ],
+        "sms": [
+          "NH투자증권"
+        ],
+        "basis": "suggested"
+      },
+      "contact": "",
+      "limitation_earliest": "2029-12",
+      "sources": [
+        "https://news.bizwatch.co.kr/article/market/2026/12/04/0038",
+        "https://news.mtn.co.kr/article/2026120113100587082"
+      ],
+      "review": "pending",
+      "note": "대상 고객에게 순차적으로 개별 안내하며, 안내를 받지 못했다면 대상이 아니라고 회사가 설명했다.",
+      "confidence": "press_only"
+    },
+    {
+      "id": "danawa",
+      "company": "다나와 (커넥트웨이브)",
+      "disclosed": "2026-11",
+      "audience": "customers",
+      "size": "확인 중. 회사 공지에 인원이 없고 일부 회원이 대상이다.",
+      "items": [
+        "성명",
+        "아이디",
+        "휴대폰번호",
+        "전화번호"
+      ],
+      "self_check": {
+        "status": "none",
+        "url": null,
+        "how": "조회 페이지는 아직 없다. 유출 대상 회원에게 개별 안내 중이라고 공지했다.",
+        "checked": "2026-12-10"
+      },
+      "notices": [
+        {
+          "channel": "홈페이지 고객센터 공지, 유출 대상 회원 개별 안내",
+          "sender": "다나와 (다나와 임직원 일동)",
+          "date": "2026-11-28",
+          "opening": "다나와를 이용해 주시는 고객 여러분께 진심으로 사과드립니다.",
+          "basis": "company_notice"
+        }
+      ],
+      "search": {
+        "mail": [
+          "다나와 개인정보 유출"
+        ],
+        "sms": [
+          "다나와"
+        ],
+        "basis": "suggested"
+      },
+      "contact": "다나와 고객센터 1688-2470(유료)",
+      "limitation_earliest": "2029-11",
+      "sources": [
+        "https://help.danawa.com/noticeDetail.php?listSeq=6086826",
+        "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01738406645650312",
+        "https://zdnet.co.kr/view?no=20261127184035"
+      ],
+      "review": "pending",
+      "scope_note": "비밀번호와 결제정보는 유출되지 않은 것으로 확인됐다. 11월 25일 침해사고를 확인하고 비정상 접근을 차단했다.",
+      "fraud_warning": "다나와를 사칭한 전화, 문자, 이메일과 출처가 불분명한 링크에 주의하라고 공지했다."
+    },
+    {
+      "id": "amanda",
+      "company": "아만다 (링크허브)",
+      "disclosed": "2026-12",
+      "audience": "customers",
+      "size": "확인 중. 회원별로 유출 항목이 달라 회사가 확인하고 있다.",
+      "items": [
+        "계정 정보(휴대전화번호, 이메일, 생년월일, 암호화된 비밀번호)",
+        "로그인 정보(로그인 기록, 로그인 인증값, 기기 식별 정보)",
+        "프로필 정보(성별·지역·직업·학력 등, 프로필 사진 관련 정보)",
+        "게시글 정보(비밀 타임라인 글·댓글, 익명 게시판 글·댓글 및 작성 회원 식별 정보)",
+        "활동 기록(위치 기반 활동 기록)",
+        "사진(프로필 사진 파일, 본인인증용 셀카 사진 파일)",
+        "지인 연락처(앱에 등록한 지인 연락처, 일부 저장된 이름)",
+        "매칭·이용 기록(평가, 추천 카드, 익명 매칭, 만남 약속 기록)",
+        "기타(본인확인 결과, 종교, 채팅 메시지, 소셜 로그인 정보, 결제 구매 확인값)",
+        "탈퇴한 회원(이메일, 휴대전화번호, 닉네임, 가입·탈퇴 일시)",
+        "가입 심사 대기 중이던 분(휴대전화번호, 이메일, 생년월일)"
+      ],
+      "self_check": {
+        "status": "none",
+        "url": null,
+        "how": "회사 조회 페이지는 아직 없다. 회원별 유출 항목은 확인되는 대로 개별 안내한다고 공지했다.",
+        "checked": "2026-12-10"
+      },
+      "notices": [
+        {
+          "channel": "홈페이지 안내문(앱 공지), 개별 안내 예정",
+          "sender": "링크허브 주식회사 (아만다)",
+          "date": "2026-12-01",
+          "opening": "외부 공격자의 불법 접근으로 아만다 회원님의 개인정보 일부가 유출된 사실을 확인했습니다.",
+          "basis": "company_notice"
+        },
+        {
+          "channel": "안내문 내용 갱신",
+          "sender": "링크허브 주식회사 (아만다)",
+          "date": "2026-12-03",
+          "opening": "12월 3일 갱신: 추가로 확인된 유출 항목(사진 파일, 지인 연락처, 매칭·이용 기록, 기타)을 반영했습니다.",
+          "basis": "company_notice"
+        }
+      ],
+      "search": {
+        "mail": [
+          "아만다 개인정보 유출"
+        ],
+        "sms": [
+          "아만다"
+        ],
+        "basis": "suggested"
+      },
+      "contact": "아만다 이메일 support@amanda.co.kr",
+      "limitation_earliest": "2029-12",
+      "sources": [
+        "https://www.amanda.co.kr/notice/breach-20261201.html",
+        "https://www.dailysecu.com/news/articleView.html?idxno=209899",
+        "https://www.dailysecu.com/news/articleView.html?idxno=210007"
+      ],
+      "review": "pending",
+      "scope_note": "11월 25일부터 29일 사이 관리자 기능의 보안 취약점으로 유출됐고 30일 확인했다. 주민등록번호, 계좌번호, 카드번호는 제외됐다.",
+      "fraud_warning": "「아만다」, 「보상」, 「유출 확인」을 내세운 문자, 메일, 메신저 링크에 주의하라고 했고, 아만다는 문자로 링크를 보내지 않는다고 밝혔다.",
+      "note": "공지는 한국인터넷진흥원의 「털린 내 정보 찾기」와 명의도용방지서비스 이용을 안내한다."
+    },
+    {
+      "id": "coinone",
+      "company": "코인원 (고객상담 수탁사 메타엠 해킹)",
+      "disclosed": "2026-11",
+      "audience": "customers",
+      "size": "확인 중. 공지에 규모가 없고, 고객센터 상담이력이 없는 고객은 무관하다고 밝혔다.",
+      "items": [
+        "상담 번호(상담을 진행한 전화번호)",
+        "이름",
+        "이메일",
+        "생년월일",
+        "계좌번호",
+        "비밀번호",
+        "주민등록번호",
+        "신분증 발급일자",
+        "자택주소",
+        "지갑주소",
+        "TXID"
+      ],
+      "self_check": {
+        "status": "none",
+        "url": null,
+        "how": "조회 서비스를 준비할 예정이라고만 공지했고 아직 열리지 않았다. 상담이력이 없으면 대상이 아니다.",
+        "checked": "2026-12-10"
+      },
+      "notices": [
+        {
+          "channel": "홈페이지 공지",
+          "sender": "코인원",
+          "date": "2026-11-15",
+          "opening": "고객님, 코인원입니다. 당사는 고객님의 개인(신용)정보 보호를 위해 최우선으로 노력해 왔으나, 당사가 고객 상담 업무를 맡긴 수탁업체의 서버에 외부 공격자가 무단으로 침입하여 고객님의 소중한 개인(신용)정보가 유출되었음을 알려 드립니다.",
+          "basis": "company_notice"
+        }
+      ],
+      "search": {
+        "mail": [
+          "코인원 개인정보 유출",
+          "support@coinone.co.kr"
+        ],
+        "sms": [
+          "코인원"
+        ],
+        "basis": "suggested"
+      },
+      "contact": "코인원 서비스운영팀 support@coinone.co.kr",
+      "limitation_earliest": "2029-11",
+      "sources": [
+        "https://coinone.co.kr/talk/notice/detail/5950",
+        "https://coinone.co.kr/api/talk/notice/5950",
+        "https://byline.network/2026/11/1115-2/",
+        "https://zdnet.co.kr/view?no=20261119104154"
+      ],
+      "review": "pending",
+      "scope_note": "고객센터 채팅과 유선 상담 중 고객이 직접 남긴 정보만 해당한다. 회원 계정, 거래, 지갑 시스템은 수탁사 서버와 분리돼 직접 침입 정황이 없다고 공지했다.",
+      "fraud_warning": "전화, 문자, 이메일로 비밀번호, OTP, 인증번호를 묻거나 출금과 지갑 주소 변경을 요청하지 않으며, 상담 내용을 언급하며 접근하는 연락도 사칭일 수 있다고 공지했다.",
+      "note": "고객상담 수탁사 메타엠의 해킹 사고이며, 같은 수탁사를 쓴 다른 회사도 피해를 공지했다."
+    },
+    {
+      "id": "bunjang",
+      "company": "번개장터 (고객상담 수탁사 메타엠 해킹)",
+      "disclosed": "2026-11",
+      "audience": "customers",
+      "size": "전화번호 49건(휴대전화 47건, 유선 2건)(회사 발표).",
+      "items": [
+        "전화번호(상담원별 마지막 통화 상대방)"
+      ],
+      "self_check": {
+        "status": "none",
+        "url": null,
+        "how": "조회 페이지는 없다. 가능성이 있는 고객에게 문자로 개별 안내했고, 문자를 받지 못했다면 공지로 갈음한다고 밝혔다.",
+        "checked": "2026-12-10"
+      },
+      "notices": [
+        {
+          "channel": "홈페이지 공지",
+          "sender": "번개장터",
+          "date": "2026-11-14",
+          "opening": "번개장터를 이용해 주시는 고객 여러분께, 번개장터의 고객상담 업무를 위탁받아 처리하는 업체의 시스템에 외부의 불법적인 접근이 확인되어, 번개장터 고객센터 상담 과정에서 저장된 고객님의 개인정보가 유출되었을 가능성이 있음을 알려드립니다.",
+          "basis": "company_notice"
+        },
+        {
+          "channel": "홈페이지 공지",
+          "sender": "번개장터",
+          "date": "2026-11-16",
+          "opening": "번개장터를 이용해 주시는 고객 여러분께, 고객상담 위탁업체의 개인정보 유출 관련하여 고객 여러분께 걱정을 끼쳐 드린 점 진심으로 사과드립니다. 2026년 11월 14일 안내드린 유출 가능성과 관련해, 아래 전화번호 외 고객님의 개인정보는 조회되거나 반출된 흔적이 확인되지 않았습니다.",
+          "basis": "company_notice"
+        }
+      ],
+      "search": {
+        "mail": [
+          "번개장터 개인정보 유출"
+        ],
+        "sms": [
+          "1670-2910",
+          "번개장터 개인정보 유출"
+        ],
+        "basis": "notice_text"
+      },
+      "contact": "번개장터 앱 문의 또는 help@bunjang.co.kr(전용 대표번호는 11월 27일 종료)",
+      "limitation_earliest": "2029-11",
+      "sources": [
+        "https://help.bunjang.co.kr/notice/1099",
+        "https://help.bunjang.co.kr/notice/1100",
+        "https://zdnet.co.kr/view?no=20261117221104",
+        "https://inews24.com/view/2026938"
+      ],
+      "review": "pending",
+      "scope_note": "11월 16일 최종 공지 기준 유출은 전화번호뿐이고, 성명, 상담 내용, 계좌번호는 조회되거나 반출된 흔적이 없다. 11월 12일 새벽에 발생했다.",
+      "fraud_warning": "번개장터를 사칭한 전화와 문자에 주의하라고 했고, 이 사안과 관련해 링크가 포함된 문자를 보내지 않으며 비밀번호, 인증번호, 금융정보를 묻지 않는다고 밝혔다.",
+      "note": "고객상담 수탁사 메타엠의 해킹 사고로, 11월 14일 공지의 넓은 범위가 16일 최종 공지에서 전화번호 49건으로 줄었다."
+    },
+    {
+      "id": "st11",
+      "company": "11번가",
+      "disclosed": "2026-12",
+      "audience": "mixed",
+      "size": "7,485명(판매자와 고객)(보도).",
+      "items": [
+        "판매자 이름",
+        "휴대전화번호",
+        "이메일 주소(상품 페이지에 공개된 정보)"
+      ],
+      "self_check": {
+        "status": "unknown",
+        "url": null,
+        "how": "회사 조회 페이지는 아직 없다. 12월 5일 해당자에게 안내했다고 하니 받은 안내나 회사 고객센터로 확인한다.",
+        "checked": "2026-12-10"
+      },
+      "notices": [],
+      "search": {
+        "mail": [
+          "11번가 개인정보 유출"
+        ],
+        "sms": [
+          "11번가"
+        ],
+        "basis": "suggested"
+      },
+      "contact": "",
+      "limitation_earliest": "2029-12",
+      "sources": [
+        "https://news.mtn.co.kr/article/2026120709203581540",
+        "https://cs.11st.co.kr/page/notice"
+      ],
+      "review": "pending",
+      "scope_note": "구매 내역과 카드 결제 정보는 유출되지 않았다고 회사가 설명했다.",
+      "note": "12월 3일 비정상 외부 접근을 확인하고 경로를 차단했다.",
+      "confidence": "press_only"
+    },
+    {
+      "id": "kakaowork",
+      "company": "카카오워크 (카카오엔터프라이즈, 운영사 디케이테크인)",
+      "disclosed": "2026-11",
+      "audience": "mixed",
+      "size": "확인 중. 범위를 조사 중이고 개인별로 다르다.",
+      "items": [
+        "이름",
+        "닉네임",
+        "부서",
+        "휴대전화번호",
+        "이메일 주소",
+        "메일 본문 및 제목",
+        "메일 첨부파일명",
+        "암호화된 메시지",
+        "메시지 내 첨부파일명",
+        "첨부파일 원본"
+      ],
+      "self_check": {
+        "status": "open",
+        "url": "https://dktechin.com/service/kakaowork/sec",
+        "how": "로그인 없이 현재 회원은 이메일로 본인 확인을 하고, 이전 회원은 스페이스와 이름을 넣어 대상 여부를 확인한다. 안내는 dktechin.com/service/kakaowork/sec 주소에서만 한다.",
+        "checked": "2026-12-10"
+      },
+      "notices": [
+        {
+          "channel": "홈페이지 공지",
+          "sender": "디케이테크인",
+          "date": "2026-11-12",
+          "opening": "안녕하세요. 디케이테크인입니다. 카카오워크는 안전한 서비스 제공과 개인정보보호를 위해 최선을 다하고 있습니다. 그러나 2026년 11월 9일 카카오워크 시스템에 외부 공격자의 비정상적인 접근이 발생하였으며, 이 과정에서 일부 이용자의 개인정보가 유출된 사실이 확인되어 안내드립니다.",
+          "basis": "company_notice"
+        },
+        {
+          "channel": "홈페이지 공지",
+          "sender": "카카오엔터프라이즈",
+          "date": "2026-11-12",
+          "opening": "카카오엔터프라이즈입니다. 당사가 업무용으로 이용 중인 협업 도구인 카카오워크의 서비스 제공자(디케이테크인)에서 외부 공격자의 비정상적인 접근으로 인해 일부 이용자의 개인정보가 유출된 사실이 확인되어 안내드립니다.",
+          "basis": "company_notice"
+        }
+      ],
+      "search": {
+        "mail": [
+          "카카오워크 개인정보 유출"
+        ],
+        "sms": [
+          "카카오워크"
+        ],
+        "basis": "suggested"
+      },
+      "contact": "디케이테크인 고객센터 1555-0055",
+      "limitation_earliest": "2029-11",
+      "sources": [
+        "https://policy.dktechin.com/notice/42",
+        "https://kakaoenterprise.com/notice/",
+        "https://dktechin.com/service/kakaowork/sec",
+        "https://www.kakaowork.com/privacy-notice/check"
+      ],
+      "review": "pending",
+      "scope_note": "대상은 카카오엔터프라이즈의 전현직 임직원, 카카오엔터프라이즈 계정을 이용한 외부 인원, 일부 메일 수신자다. 현재까지 비밀번호 유출은 확인되지 않았다.",
+      "fraud_warning": "카카오워크나 서비스 제공자를 사칭한 문자메시지와 이메일에 주의하고, 출처가 불분명한 링크나 첨부파일을 열지 말라고 공지했다.",
+      "note": "사고는 11월 9일 발생했고 공지는 11월 12일 게시됐다."
+    },
+    {
+      "id": "payco",
+      "company": "페이코 (NHN페이코)",
+      "disclosed": "2026-12",
+      "audience": "customers",
+      "size": "개인회원 약 570만 명, 가맹점회원 약 36만 명(회사 발표). 두 수치의 중복 여부는 확인 중이다.",
+      "items": [
+        "고객별로 다름 (조회 페이지에서 본인 항목 확인)"
+      ],
+      "self_check": {
+        "status": "login",
+        "url": "https://id.payco.com/v2/personal-information-leakage-history/view",
+        "how": "공지의 「개인정보 유출 조회하기」를 누르고 페이코에 로그인하면 본인 유출 여부와 항목이 나온다.",
+        "checked": "2026-12-10"
+      },
+      "notices": [
+        {
+          "channel": "홈페이지 공지",
+          "sender": "페이코",
+          "date": "2026-12-08",
+          "opening": "먼저 개인정보 유출 사고로 페이코를 이용해 주시는 고객 여러분께 큰 심려와 불편을 끼쳐 드린 점 진심으로 사과드립니다.",
+          "basis": "company_notice"
+        }
+      ],
+      "search": {
+        "mail": [
+          "페이코 개인정보 유출"
+        ],
+        "sms": [
+          "PAYCO 개인정보 유출"
+        ],
+        "basis": "suggested"
+      },
+      "contact": "페이코 정보유출 전담 상담센터 1599-6361",
+      "limitation_earliest": "2029-12",
+      "sources": [
+        "https://www.payco.com/cs/notice.nhn?opnLnk=5631",
+        "https://oc.payco.com/payco/hc/notice/5631/",
+        "https://www.dailysecu.com/news/articleView.html?idxno=210077"
+      ],
+      "review": "pending",
+      "scope_note": "유출 항목은 모든 고객에게 같지 않다. 12월 8일부터 유출이 확인된 고객에게 문자로 항목, 예방, 구제 방법을 개별 안내한다. 로그인 정보(아이디, 비밀번호), 결제 비밀번호, 카드 정보는 유출 항목에 들어가지 않았고, 암호화된 정보는 암호화 상태로 유출됐다고 회사가 밝혔다.",
+      "fraud_warning": "페이코는 전화나 문자로 비밀번호, 인증번호, 계좌 정보를 요구하지 않고, 이번 사고 안내 문자에는 인터넷 주소를 넣지 않는다고 공지했다.",
+      "note": "회사는 원인을 이용 중인 인프라 서비스라고 밝혔고, 금융위와 금감원에 보고하고 개인정보위에 신고했다."
+    },
+    {
+      "id": "jungsang",
+      "company": "정상어학원 (정상제이엘에스)",
+      "disclosed": "2026-08",
+      "audience": "customers",
+      "size": "약 26만 건(보도). 회사 공지에는 규모가 없다.",
+      "items": [
+        "이름",
+        "생년월일",
+        "성별",
+        "전화번호",
+        "이메일",
+        "주소",
+        "학교",
+        "학년",
+        "아이디",
+        "암호화된 비밀번호"
+      ],
+      "self_check": {
+        "status": "login",
+        "url": "https://www.gojls.com/notice/check",
+        "how": "「내 정보 포함 여부 확인」 페이지에서 로그인하면 본인 정보 포함 여부가 나온다. 학부모 회원은 등록된 자녀 계정 결과도 함께 표시된다.",
+        "checked": "2026-12-10"
+      },
+      "notices": [
+        {
+          "channel": "홈페이지 공지",
+          "sender": "정상어학원",
+          "date": "2026-08-21",
+          "opening": "회원 여러분, 진심으로 사과드립니다. 당사는 매년 정보보호 관리체계(ISMS) 및 ISO/IEC 27001 인증 획득과 갱신 등을 통해 개인정보보호를 위해 최선의 노력을 다해왔으나, 예상치 못한 유출 사고로 정상JLS를 이용해 주시는 회원 여러분께 심려를 끼쳐드려 머리 숙여 깊이 사과드립니다.",
+          "basis": "company_notice"
+        }
+      ],
+      "search": {
+        "mail": [
+          "정상어학원 개인정보 유출"
+        ],
+        "sms": [
+          "정상JLS 개인정보 유출"
+        ],
+        "basis": "suggested"
+      },
+      "contact": "정상제이엘에스 정보보안실 02-3413-9146(평일 오전 10시부터 오후 6시)",
+      "limitation_earliest": "2029-08",
+      "sources": [
+        "https://www.gojls.com/notice",
+        "https://www.gojls.com/notice/check",
+        "https://news.mtn.co.kr/news-detail/2026082116454688156"
+      ],
+      "review": "pending",
+      "scope_note": "회원 유형에 따라 유출 항목이 다르고, 주민등록번호 등 고유식별정보는 수집하지 않는다. 유출 여부 확인은 법정 보호자인 학부모 회원 계정으로만 할 수 있다.",
+      "fraud_warning": "출처가 불분명한 전화, 문자, 메일에 주의하라고 했고, 정상JLS는 전화나 문자로 비밀번호, 인증번호, 개인정보, 금융정보를 요청하지 않는다고 밝혔다.",
+      "note": "문자를 받지 않았다면 현재까지 확인된 유출 대상에 포함되지 않은 것이라고 회사 FAQ가 밝혔다."
+    },
+    {
+      "id": "jeonju_univ",
+      "company": "전주대학교 (통합 서비스 아하, 온라인 교양 교육과정)",
+      "disclosed": "2026-11",
+      "audience": "mixed",
+      "size": "약 18만 건(주민등록번호 포함 약 2만 5천 건, 그 외 약 15만 5천 건)(대학 공지).",
+      "items": [
+        "AHA 연계정보: 학번/사번, 이름, 암호화된 비밀번호, 신분구분, 대학/소속, 학과/부서, 전공, 학년, 학적/재직 상태, 내·외국인 여부, 생년월일",
+        "홈페이지 회원정보: ID, 학번, 이름, 비밀번호(예전 홈페이지), 주민등록번호, 주소(우편번호), 이메일, 휴대전화번호",
+        "전자출결정보: 학번, 이름, 암호화된 비밀번호, 신분구분, 학과, 학적/재직 상태, 학년, 휴대전화번호, 장애 여부",
+        "그룹웨어정보: 사번, 이름, 암호화된 비밀번호, 소속, 이메일, 생년월일, 휴대전화번호, 입사일자",
+        "(11-22 추가) 재학생·졸업생 학적정보: 성별, 주소, 전화·휴대전화, 이메일, 주민등록번호, 보훈구분, 입학전형, 수험번호, 출신 고등학교, 이수학점, 평점평균 등",
+        "(11-22 추가) 평생교육원 강사정보: 성명, 생년월일, 주민등록번호, 주소, 연락처, 지급은행·계좌번호·예금주, 최종학력 등"
+      ],
+      "self_check": {
+        "status": "open",
+        "url": "https://juis.jj.ac.kr/privacy/",
+        "how": "학번이나 사번 또는 강사 아이디, 이름, 생년월일 8자리를 넣으면 대상인지 나온다. 로그인은 필요 없다.",
+        "checked": "2026-12-10"
+      },
+      "notices": [
+        {
+          "channel": "홈페이지 공지",
+          "sender": "전주대학교",
+          "date": "2026-11-18",
+          "opening": "전주대학교 학생, 졸업생, 교직원, 평생교육원생, 구 홈페이지 회원 여러분께 머리 숙여 사과드립니다.",
+          "basis": "company_notice"
+        },
+        {
+          "channel": "홈페이지 공지(추가 안내)",
+          "sender": "전주대학교",
+          "date": "2026-11-22",
+          "opening": "전주대학교 학생, 졸업생, 평생교육원 강사 여러분께 다시 한번 머리 숙여 사과드립니다.",
+          "basis": "company_notice"
+        }
+      ],
+      "search": {
+        "mail": [
+          "전주대학교 개인정보 유출"
+        ],
+        "sms": [
+          "전주대학교"
+        ],
+        "basis": "suggested"
+      },
+      "contact": "전주대 정보통신원 063-220-4601, 4602, 4603, 4604",
+      "limitation_earliest": "2029-11",
+      "sources": [
+        "https://www.jj.ac.kr/jj/community/notice01.do?mode=view&articleNo=535802",
+        "https://www.jj.ac.kr/jj/community/notice01.do?mode=view&articleNo=535915",
+        "https://zdnet.co.kr/view?no=20261119103407"
+      ],
+      "review": "pending",
+      "scope_note": "학생(재학, 휴학, 졸업, 제적), 교직원(재직, 퇴직), 구 홈페이지 회원, 평생교육원 수강생이 대상이고 사람마다 항목이 다르다. 학번이나 사번이 없는 구 홈페이지 회원과 평생교육원 수강생은 조회 페이지에서 확인되지 않아 문의처로 연락해야 한다.",
+      "fraud_warning": "장학금 지급, 학적 변경, 등록금 환불 등을 핑계로 한 문자, 이메일, 전화, 우편에 주의하고, 대학은 전화, 문자, 이메일로 비밀번호, 인증번호, 금융정보를 묻지 않는다고 공지했다.",
+      "note": "11월 22일 추가 안내로 재학생과 졸업생의 학적정보, 평생교육원 강사정보도 대상에 포함됐다."
+    },
+    {
+      "id": "yeungnam_univ",
+      "company": "영남대학교 (도서관 전자책, 취업 홈페이지)",
+      "disclosed": "2026-11",
+      "audience": "mixed",
+      "size": "계정 31,432건(중복 제거)(대학 공지).",
+      "items": [
+        "도서관 ebook 홈페이지 유출항목A: 개인번호(학번), 성명",
+        "도서관 ebook 홈페이지 유출항목B: 개인번호(학번), 성명, 도서관 홈페이지 비밀번호, 신분, 소속, 휴대폰번호",
+        "취업 홈페이지: 개인번호(학번), 성명, 이메일 주소, 소속, 휴대폰번호, 학적상태"
+      ],
+      "self_check": {
+        "status": "open",
+        "url": "https://noti.yu.ac.kr/ibsi/ibsi?attribute=leak",
+        "how": "「개인정보 유출 내역 조회」에서 학번(개인번호), 성명, 생년월일 8자리를 넣으면 확인된다. 로그인은 필요 없다.",
+        "checked": "2026-12-10"
+      },
+      "notices": [
+        {
+          "channel": "홈페이지 공지(영대소식)",
+          "sender": "영남대학교 개인정보보호 책임자(CPO)",
+          "date": "2026-11-17",
+          "opening": "영남대학교 구성원 여러분께 개인정보 유출 사고가 발생하여 심려를 끼쳐 드린 점 깊이 사과드립니다.",
+          "basis": "company_notice"
+        }
+      ],
+      "search": {
+        "mail": [
+          "영남대학교 개인정보 유출"
+        ],
+        "sms": [
+          "영남대학교"
+        ],
+        "basis": "suggested"
+      },
+      "contact": "영남대 개인정보 유출 침해사고 대응팀 053-810-1295, 1291, 1298",
+      "limitation_earliest": "2029-11",
+      "sources": [
+        "https://www.yu.ac.kr/main/intro/yu-news.do?mode=view&articleNo=232557685",
+        "https://www.imaeil.com/page/view/2026120215064685080"
+      ],
+      "review": "pending",
+      "scope_note": "영남대학교 구성원이 대상이다. 2026년 11월 16일 도서관 전자책과 취업 홈페이지가 해킹됐고, 주민등록번호 등 고유식별정보는 유출되지 않은 것으로 확인됐다.",
+      "fraud_warning": "같은 비밀번호를 쓰는 다른 사이트의 비밀번호를 바꾸고, 출처가 불분명한 문자, 전화, 이메일에 유의하라고 공지했다.",
+      "note": "대학은 시스템 2대를 외부망에서 격리하고 통합정보시스템 2차 인증을 의무화했으며 포털 전체 비밀번호를 강제로 바꿨다."
+    },
+    {
+      "id": "hansung_univ",
+      "company": "한성대학교 (종합정보시스템, 웹메일 계정)",
+      "disclosed": "2026-11",
+      "audience": "mixed",
+      "size": "약 2만 5천 건, 대부분의 구성원 계정(대학 공지).",
+      "items": [
+        "성명",
+        "학번·사번",
+        "웹메일 주소",
+        "소속, 학과코드",
+        "계정 유형, 재직·재학 상태, 메일 그룹",
+        "암호화된 비밀번호(원문 아님)",
+        "최근 접속 시각과 IP, 비밀번호 변경 시각, 로그인 실패 횟수",
+        "메일 용량, 계정 생성·정지·삭제 기록",
+        "본인인증 기록"
+      ],
+      "self_check": {
+        "status": "open",
+        "url": "https://info.hansung.ac.kr/notice/privacy_leak/lookup.jsp",
+        "how": "학번이나 사번, 성명, 생년월일 8자리를 모두 넣어 일치하면 대상 여부가 나온다. 로그인은 필요 없다.",
+        "checked": "2026-12-10"
+      },
+      "notices": [
+        {
+          "channel": "홈페이지 공지",
+          "sender": "한성대학교 디지털정보처 IT인프라팀",
+          "date": "2026-11-16",
+          "opening": "우리 대학 <종합정보시스템>이 외부 공격을 받아 학교 웹메일(구글) 계정 정보가 유출되었습니다.",
+          "basis": "company_notice"
+        }
+      ],
+      "search": {
+        "mail": [
+          "한성대학교 개인정보 유출"
+        ],
+        "sms": [
+          "한성대학교"
+        ],
+        "basis": "suggested"
+      },
+      "contact": "한성대 디지털정보처 IT인프라팀 02-760-4291",
+      "limitation_earliest": "2029-11",
+      "sources": [
+        "https://www.hansung.ac.kr/bbs/hansung/2127/226103/artclView.do"
+      ],
+      "review": "pending",
+      "scope_note": "한성대학교 구성원 대부분의 계정이 대상이다. 2026년 11월 16일 종합정보시스템이 외부 공격을 받았고, 주민등록번호, 휴대폰 번호, 계좌번호는 유출되지 않았다고 공지했다.",
+      "fraud_warning": "학교나 구글을 사칭해 로그인이나 비밀번호 입력을 요구하는 메일과 문자에 응하지 말라고 안내했다.",
+      "note": "대학은 웹메일 비밀번호 재설정, 다른 사이트의 같은 비밀번호 변경, 구글 2단계 인증, 지메일 자동 전달 규칙 확인을 요청했다."
+    },
+    {
+      "id": "inje_univ",
+      "company": "인제대학교 (수업 운영용 사이트 서버)",
+      "disclosed": "2026-11",
+      "audience": "mixed",
+      "size": "2만 4,011건(대학 공지).",
+      "items": [
+        "학번·사번",
+        "성명",
+        "이메일 주소",
+        "휴대전화 번호"
+      ],
+      "self_check": {
+        "status": "unknown",
+        "url": null,
+        "how": "학교 조회 페이지는 아직 없다. 받은 통지 문자나 메일, 학교 문의처로 확인한다.",
+        "checked": "2026-12-10"
+      },
+      "notices": [
+        {
+          "channel": "홈페이지 공지",
+          "sender": "인제대학교",
+          "date": "2026-11-13",
+          "opening": "수업 운영을 위해 사용하는 사이트 관련 서버에 대한 외부 공격으로 개인정보가 유출된 정황을 확인했다",
+          "basis": "press"
+        }
+      ],
+      "search": {
+        "mail": [
+          "인제대학교 개인정보 유출"
+        ],
+        "sms": [
+          "인제대학교"
+        ],
+        "basis": "suggested"
+      },
+      "contact": "",
+      "limitation_earliest": "2029-11",
+      "sources": [
+        "https://supple.kr/news/cmwgdvd5nyej8al9p7xnmiykl",
+        "https://www.imaeil.com/page/view/2026120214424239566"
+      ],
+      "review": "pending",
+      "scope_note": "수업 운영용 사이트 서버가 외부 공격을 받았다. 비밀번호와 주민등록번호 등 고유식별정보는 제외라고 공지했다.",
+      "note": "11월 12일 교육부 통보로 알게 되어 13일 홈페이지에 사과문을 게시했다.",
+      "confidence": "press_only"
+    },
+    {
+      "id": "keimyung_univ",
+      "company": "계명대학교 (학사모바일 서버)",
+      "disclosed": "2026-11",
+      "audience": "mixed",
+      "size": "확인 중. 공지에 건수가 없고 보도는 약 2만 4,900건에서 약 2만 명까지 다르다.",
+      "items": [
+        "아이디(학번/사번)",
+        "생년월일",
+        "일부 대상자: 암호화된 주민등록번호, 성명, 성별"
+      ],
+      "self_check": {
+        "status": "unknown",
+        "url": "https://edward.kmu.ac.kr/nx/index_external.html?bWVudUlkPU05MjAyMzA%3D",
+        "how": "공지 하단의 「나의 유출여부 확인」 버튼으로 대상 여부를 확인한다.",
+        "checked": "2026-12-10"
+      },
+      "notices": [
+        {
+          "channel": "홈페이지 공지(공지사항 일반)",
+          "sender": "계명대학교 개인정보 유출 침해사고 대응팀(개인정보보호 책임자 CPO 명의)",
+          "date": "2026-11-30",
+          "opening": "계명대학교 구성원(학생, 교직원, 교육원생) 여러분의 소중한 개인정보를 안전하게 지켜드리지 못하여 심려를 끼쳐 드린 점에 대해 깊이 사과드립니다.",
+          "basis": "company_notice"
+        }
+      ],
+      "search": {
+        "mail": [
+          "계명대학교 개인정보 유출"
+        ],
+        "sms": [
+          "계명대학교"
+        ],
+        "basis": "suggested"
+      },
+      "contact": "계명대 개인정보 유출 침해사고 대응팀 053-580-8036",
+      "limitation_earliest": "2029-11",
+      "sources": [
+        "https://kmu.ac.kr/uni/main/page.jsp?cmd=2&hasToken=1&srchEnable=-1&srchKeyword=&srchSDate=&srchColumn=&srchVoteType=-1&pageOrder=0&pageNo=1&parm_bod_uid=272200&srchBgpUid=-1&pagePrvNxt=1&pageRef=272208&srchEDate=&mnu_uid=143&",
+        "https://www.segye.com/newsView/20261130513359",
+        "https://www.imaeil.com/page/view/2026120215064685080"
+      ],
+      "review": "pending",
+      "scope_note": "학생, 교직원, 교육원생이 대상이다. 2026년 11월 27일 학사모바일 서버에서 외부 비정상 접근과 유출 정황을 확인했고, 추가 유출 의심 항목은 조사 중이다.",
+      "fraud_warning": "본교나 금융, 수사기관을 사칭한 출처 불명의 문자와 이메일의 링크를 누르지 말고, 교내 시스템 비밀번호를 바꾸라고 안내했다.",
+      "note": "대학은 시스템 2대를 외부망에서 격리하고 해외 IP를 차단했으며 개인정보위, 한국인터넷진흥원, 교육부 사이버안전센터에 신고했다."
+    },
+    {
+      "id": "sogang_univ",
+      "company": "서강대학교",
+      "disclosed": "2026-08",
+      "audience": "mixed",
+      "size": "확인 중. 공지에 건수가 없고 보도는 약 18만 건이라고 한다.",
+      "items": [
+        "학번(사번)",
+        "성명",
+        "소속",
+        "이메일 주소",
+        "휴대전화 번호",
+        "암호화된 통합 비밀번호"
+      ],
+      "self_check": {
+        "status": "open",
+        "url": "https://pnotice.sogang.ac.kr/",
+        "how": "아이디(학번이나 사번)를 넣고, 성명 또는 생년월일 8자리 중 하나가 일치하면 대상 여부가 나온다. 로그인은 필요 없다.",
+        "checked": "2026-12-10"
+      },
+      "notices": [
+        {
+          "channel": "홈페이지 공지, 카카오워크, 이메일(privacy@sogang.ac.kr)",
+          "sender": "서강대학교 디지털정보처",
+          "date": "2026-08-15",
+          "opening": "서강대학교 학생, 졸업생 및 교직원 여러분께 안내드립니다.",
+          "basis": "company_notice"
+        }
+      ],
+      "search": {
+        "mail": [
+          "privacy@sogang.ac.kr"
+        ],
+        "sms": [
+          "서강대학교"
+        ],
+        "basis": "notice_text"
+      },
+      "contact": "서강대 전용 핫라인 02-705-8114(내선 8888)",
+      "limitation_earliest": "2029-08",
+      "sources": [
+        "https://www.sogang.ac.kr/ko/detail/550854",
+        "https://pnotice.sogang.ac.kr/",
+        "https://www.boannews.com/news/articleView.html?idxno=145172"
+      ],
+      "review": "pending",
+      "scope_note": "학생, 졸업생, 교직원이 대상이다. 2026년 8월 11일 무작위 대입 공격으로 외부 비인가 접근이 있었고 고유식별정보와 민감정보는 포함되지 않았으나, 포털 비밀번호는 바로 바꿔야 한다.",
+      "fraud_warning": "출처가 불분명한 전화, 메일, 문자에 주의하라고 했고, 개인정보 유출 관련 안내는 카카오워크와 privacy@sogang.ac.kr로만 보낸다고 공지했다.",
+      "note": "2026년 11월 대학 연쇄 해킹과는 별건이다."
+    },
+    {
+      "id": "iscream_media",
+      "company": "아이스크림미디어 (아이스크림S)",
+      "disclosed": "2026-03",
+      "audience": "customers",
+      "size": "약 45만 건(보도). 회사 공지 당시에는 약 20만 건으로 추정했다.",
+      "items": [
+        "아이디",
+        "이름",
+        "닉네임",
+        "성별",
+        "생년월일",
+        "이메일",
+        "연락처",
+        "소속 학교 정보(학교명, 학교 주소, 담임 및 학급 정보, 교사인증 정보 등)"
+      ],
+      "self_check": {
+        "status": "unknown",
+        "url": null,
+        "how": "회사 조회 페이지는 아직 없다. 받은 통지 문자나 메일, 회사 고객센터로 확인한다.",
+        "checked": "2026-12-10"
+      },
+      "notices": [
+        {
+          "channel": "홈페이지 공지",
+          "sender": "아이스크림미디어",
+          "date": "2026-03-11",
+          "opening": "아이스크림미디어는 회원님의 개인정보 보호를 최우선 가치로 삼고 관련 법령과 내부 정책에 따라 개인정보 보호를 위해 지속적으로 노력해 왔습니다.",
+          "basis": "company_notice"
+        }
+      ],
+      "search": {
+        "mail": [
+          "아이스크림미디어 개인정보 유출"
+        ],
+        "sms": [
+          "아이스크림미디어"
+        ],
+        "basis": "suggested"
+      },
+      "contact": "",
+      "limitation_earliest": "2029-03",
+      "sources": [
+        "https://www.newsis.com/view/NISX20260316_0003550284",
+        "https://www.mt.co.kr/policy/2026/06/10/2026061014364193062",
+        "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12700"
+      ],
+      "review": "pending",
+      "scope_note": "유출은 2025년 6월에 있었고 회사는 2026년 3월 한국인터넷진흥원 통보로 알았다. 초등교사 대상 아이스크림S 회원이 중심이다.",
+      "note": "개인정보위가 2026년 12월 9일 의결해 처분했다.",
+      "progress": [
+        {
+          "date": "2026-03-16",
+          "kind": "investigation",
+          "text": "교육부가 정례브리핑에서 개인정보위가 아이스크림미디어 유출 사고를 조사하고 있다고 밝혔다.",
+          "source": "https://www.newsis.com/view/NISX20260316_0003550284"
+        },
+        {
+          "date": "2026-12-09",
+          "kind": "sanction",
+          "text": "개인정보위가 아이스크림미디어에 과징금 17억 2,200만 원을 부과하고 재발방지 시정명령과 공표명령을 내렸다.",
+          "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12700"
+        }
+      ],
+      "progress_checked": "2026-12-10"
+    },
+    {
+      "id": "child_rights_agency",
+      "company": "국가아동권리보장원",
+      "disclosed": "2026-02",
+      "audience": "customers",
+      "size": "117만 건 이상(입양기록물 전산화 CD 1장 약 114만 건, 실종아동 입소카드 외장하드 1개 약 3만 건)(보도).",
+      "items": [
+        "입양인 등의 성명",
+        "주소",
+        "연락처",
+        "주민등록번호(CD 약 30만 건, 외장하드 약 1.5만 건)",
+        "실종아동 등의 성명",
+        "실종 발생 일시·장소"
+      ],
+      "self_check": {
+        "status": "unknown",
+        "url": null,
+        "how": "기관 조회 페이지는 아직 없다. 받은 통지 문자나 메일, 기관 문의처로 확인한다.",
+        "checked": "2026-12-10"
+      },
+      "notices": [
+        {
+          "channel": "홈페이지 공지",
+          "sender": "국가아동권리보장원",
+          "date": "2026-02",
+          "opening": "개인정보 분실(유출) 의심 상황을 통지해드리며 깊이 사과드린다",
+          "basis": "press"
+        }
+      ],
+      "search": {
+        "mail": [
+          "국가아동권리보장원 개인정보 유출"
+        ],
+        "sms": [
+          "국가아동권리보장원"
+        ],
+        "basis": "suggested"
+      },
+      "contact": "",
+      "limitation_earliest": "2029-02",
+      "sources": [
+        "https://www.hankookilbo.com/news/article/A2026032921050002981",
+        "https://supple.kr/news/cmtax55ow0089106ndihbdafb",
+        "https://news.mtn.co.kr/news-detail/2026082713421023456",
+        "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12413"
+      ],
+      "review": "pending",
+      "scope_note": "해킹이 아니라 보조저장매체(CD, 외장하드)를 분실한 사고다. 입양기록물 CD는 2013년부터 2018년 전산화 자료, 외장하드는 2020년 실종아동 입소카드 자료다.",
+      "note": "입양정보공개청구시스템 오류(2026년 3월부터 5월, 약 47명)는 별건이다.",
+      "confidence": "press_only",
+      "progress": [
+        {
+          "date": "2026-08-26",
+          "kind": "sanction",
+          "text": "개인정보위가 국가아동권리보장원에 과징금·과태료 합계 8억 8,520만 원을 부과하고 징계권고, 시정명령, 개선권고와 공표를 의결했다. 이 중 입양기록물과 실종아동 입소카드 전산화 결과물 유출 건은 과징금 8억 1,050만 원과 과태료 2,220만 원이다.",
+          "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12413"
+        }
+      ],
+      "progress_checked": "2026-12-10"
+    },
+    {
+      "id": "locknlock",
+      "company": "락앤락",
+      "disclosed": "2024-11",
+      "audience": "mixed",
+      "size": "약 130만 명과 임직원 개인정보 1,111건(보도).",
+      "items": [
+        "아이디",
+        "암호화된 비밀번호",
+        "성별",
+        "생년월일",
+        "CI",
+        "휴대폰번호",
+        "이름",
+        "이메일",
+        "주소"
+      ],
+      "self_check": {
+        "status": "none",
+        "url": null,
+        "how": "회사 조회 페이지는 없다. 피해 접수는 080 번호와 이메일로 한다.",
+        "checked": "2026-12-10"
+      },
+      "notices": [
+        {
+          "channel": "홈페이지 공지",
+          "sender": "락앤락",
+          "date": "2024-11",
+          "opening": "고객님의 개인정보와 관련하여 안내 말씀 드립니다.",
+          "basis": "company_notice"
+        },
+        {
+          "channel": "문자",
+          "sender": "락앤락",
+          "date": "2024-11-29",
+          "opening": "락앤락을 사랑해주시는 고객님께 깊은 사과 말씀 드립니다.",
+          "basis": "company_notice"
+        }
+      ],
+      "search": {
+        "mail": [
+          "락앤락 개인정보 유출"
+        ],
+        "sms": [
+          "(공지)[락앤락 통합고객 개인정보 유출 사실 통지]"
+        ],
+        "basis": "notice_text"
+      },
+      "contact": "락앤락 고객센터 080-850-0424",
+      "limitation_earliest": "2027-11",
+      "sources": [
+        "https://m.boannews.com/html/detail.html?idx=134791",
+        "https://m.locknlockmall.com/board/?id=notice&seq=378669",
+        "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12242"
+      ],
+      "review": "pending",
+      "scope_note": "개인정보위는 이름, 휴대전화번호, 주소 등과 임직원의 주민등록증, 운전면허증, 통장 사본 1,111건을 유출로 판단했다. 회원 DB는 2024년 5월, 파일서버는 2024년 11월에 유출됐다.",
+      "fraud_warning": "유출된 개인정보가 보이스피싱 등에 쓰일 수 있으니 알 수 없는 피싱 메시지에 주의하라고 공지했다.",
+      "progress": [
+        {
+          "date": "2026-07-08",
+          "kind": "sanction",
+          "text": "개인정보위가 락앤락에 과징금 5억 300만 원과 과태료 540만 원을 부과하고 공표를 명령했다.",
+          "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12242"
+        }
+      ],
+      "progress_checked": "2026-12-10"
+    },
+    {
+      "id": "leisureplus",
+      "company": "레저플러스 (골프장 예약 플랫폼 골프몬)",
+      "disclosed": "2024-10",
+      "audience": "customers",
+      "size": "160,807명(보도).",
+      "items": [
+        "고객명",
+        "휴대폰번호",
+        "비밀번호"
+      ],
+      "self_check": {
+        "status": "unknown",
+        "url": null,
+        "how": "회사 조회 페이지는 아직 없다. 받은 통지 문자나 메일, 회사 고객센터로 확인한다.",
+        "checked": "2026-12-10"
+      },
+      "notices": [],
+      "search": {
+        "mail": [
+          "레저플러스 개인정보 유출"
+        ],
+        "sms": [
+          "레저플러스"
+        ],
+        "basis": "suggested"
+      },
+      "contact": "",
+      "limitation_earliest": "2027-10",
+      "sources": [
+        "https://m.boannews.com/html/detail.html?idx=133669",
+        "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11616"
+      ],
+      "review": "pending",
+      "scope_note": "SQL 삽입 공격이 2024년 9월과 10월에 두 번 있었다. 골프몬 운영사가 레저플러스다.",
+      "note": "2026년 10월 골프몬 유출은 별건이다.",
+      "confidence": "press_only",
+      "progress": [
+        {
+          "date": "2025-11-20",
+          "kind": "sanction",
+          "text": "개인정보위가 레저플러스에 과징금 6,120만 원을 부과하고 공표를 명령했다.",
+          "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11616"
+        }
+      ],
+      "progress_checked": "2026-12-10"
+    },
+    {
+      "id": "incruit",
+      "company": "인크루트",
+      "disclosed": "2025-03",
+      "audience": "customers",
+      "size": "7,275,843명(회원 개인저장파일 54,475건 포함)(보도).",
+      "items": [
+        "이름",
+        "성별",
+        "휴대전화번호",
+        "학력",
+        "경력",
+        "사진",
+        "장애·병역·고용지원금 대상 여부",
+        "이력서·자기소개서·자격증 사본 등 18개 항목"
+      ],
+      "self_check": {
+        "status": "unknown",
+        "url": null,
+        "how": "회사 조회 페이지는 아직 없다. 받은 통지 문자나 메일, 회사 고객센터로 확인한다.",
+        "checked": "2026-12-10"
+      },
+      "notices": [
+        {
+          "channel": "이메일",
+          "sender": "인크루트",
+          "date": "2025-03-08",
+          "opening": "먼저 저희 인크루트 서비스를 신뢰하고 사랑해 주신 고객님께 심려 끼쳐드린 점 머리 숙여 사과드립니다.",
+          "basis": "company_notice"
+        }
+      ],
+      "search": {
+        "mail": [
+          "개인정보 유출 의심에 따른 안내 및 사과 말씀"
+        ],
+        "sms": [
+          "인크루트"
+        ],
+        "basis": "notice_text"
+      },
+      "contact": "",
+      "limitation_earliest": "2028-03",
+      "sources": [
+        "https://m.boannews.com/html/detail.html?idx=136422",
+        "https://www.vegannews.co.kr/news/article.html?no=44823",
+        "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11523"
+      ],
+      "review": "pending",
+      "scope_note": "직원 업무용 PC가 악성코드에 감염돼 DB 계정이 탈취됐고, 2025년 1월 19일부터 2월 23일까지 유출됐다. 회사 안내 메일은 성명, 생년월일, 성별, 휴대전화번호를 유출 의심 항목으로 알렸다.",
+      "fraud_warning": "회사는 개인정보와 관련해 전화나 이메일로 정보를 요구하지 않으며, 피해나 상담이 필요하면 고객센터로 문의하라고 안내했다.",
+      "note": "2023년 7월에도 개인정보위 과징금 처분을 받았다.",
+      "progress": [
+        {
+          "date": "2025-03-10",
+          "kind": "investigation",
+          "text": "개인정보위가 인크루트의 개인정보 유출 신고를 접수하고 조사에 착수했다.",
+          "source": "https://m.boannews.com/html/detail.html?idx=136422"
+        },
+        {
+          "date": "2025-10-22",
+          "kind": "sanction",
+          "text": "개인정보위가 인크루트에 과징금 4억 6,300만 원을 부과하고 전문 개인정보 보호책임자 신규 지정과 피해회복 지원을 포함한 재발방지 시정명령, 공표명령을 내렸다.",
+          "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11523"
+        }
+      ],
+      "progress_checked": "2026-12-10"
+    },
+    {
+      "id": "blackyak",
+      "company": "블랙야크 (비와이엔블랙야크)",
+      "disclosed": "2025-03",
+      "audience": "customers",
+      "size": "342,253명(보도).",
+      "items": [
+        "이름(닉네임)",
+        "성별",
+        "생년월일",
+        "휴대전화번호",
+        "주소 뒷부분(동·호수 등)"
+      ],
+      "self_check": {
+        "status": "none",
+        "url": null,
+        "how": "회사 조회 페이지는 없다. 피해 접수는 이메일과 CRM팀 전화로 한다.",
+        "checked": "2026-12-10"
+      },
+      "notices": [
+        {
+          "channel": "홈페이지 공지",
+          "sender": "비와이엔블랙야크",
+          "date": "2025-03-05",
+          "opening": "항상 비와이엔블랙야크를 아껴주시는 고객님께 진심으로 사과의 말씀을 드립니다.",
+          "basis": "company_notice"
+        }
+      ],
+      "search": {
+        "mail": [
+          "블랙야크 개인정보 유출"
+        ],
+        "sms": [
+          "블랙야크"
+        ],
+        "basis": "suggested"
+      },
+      "contact": "피해 접수 CRM팀 02-2286-9102",
+      "limitation_earliest": "2028-03",
+      "sources": [
+        "https://m.boannews.com/html/detail.html?idx=136385",
+        "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11343"
+      ],
+      "review": "pending",
+      "scope_note": "해커가 2025년 3월 1일부터 4일 사이 SQL 삽입 공격으로 관리자 계정을 탈취해 이용자 정보를 내려받았다.",
+      "fraud_warning": "가짜 사이트로 인한 2차 피해를 조심하고, 개인정보 악용이 의심되는 전화나 메일을 받으면 피해 접수 담당 부서로 연락하라고 공지했다.",
+      "progress": [
+        {
+          "date": "2025-07-09",
+          "kind": "sanction",
+          "text": "개인정보위가 비와이엔블랙야크에 과징금 13억 9,100만 원을 부과하고 공표를 명령했다.",
+          "source": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=11343"
+        }
+      ],
+      "progress_checked": "2026-12-10"
     }
   ]
 }

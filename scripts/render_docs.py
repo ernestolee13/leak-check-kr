@@ -33,6 +33,8 @@ STATUS = {
 }
 CHECK = {"open": "열림", "login": "로그인 후 조회", "closed": "닫힘", "none": "조회 창구 없음", "unknown": "확인 못 함"}
 AUDIENCE = {"customers": "이용자", "employees": "임직원, 협력사", "mixed": "이용자와 임직원"}
+PROGRESS_KIND = {"investigation": "조사", "sanction": "행정 처분", "criminal": "수사와 재판", "lawsuit": "소송 제기",
+                 "judgment": "판결", "mediation": "분쟁조정", "compensation": "회사 보상"}
 NOTICE_BASIS = {"company_notice": "회사 공지", "user_post": "이용자 공개 인증 글(비식별)", "press": "보도", "notice": "개별 통지(비식별)"}
 
 
@@ -119,6 +121,8 @@ def cases_md(cases: dict) -> str:
             out.append(f"- 사칭 주의: {c['fraud_warning']}")
         if c.get("note"):
             out.append(f"- 참고: {c['note']}")
+        for pr in sorted(c.get("progress", []), key=lambda x: x["date"], reverse=True):
+            out.append(f"- 진행 {pr['date']} ({PROGRESS_KIND[pr['kind']]}): {pr['text']} [출처]({pr['source']})")
         out.append(f"- 가장 이른 시효 만료 예상 {c['limitation_earliest']} (알려진 달에 3년을 더한 값, 법률 판단 아님)")
         if c.get("sources"):
             out.append("- 출처: " + ", ".join(c["sources"]))

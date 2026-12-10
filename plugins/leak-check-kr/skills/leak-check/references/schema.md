@@ -25,6 +25,8 @@
 | `confidence` | `press_only`면 회사 공지를 확인하지 못한 사건 |
 | `review` | `pending`이면 새로 들어와 아직 사람이 확인하지 않은 사건. 조회 방법과 통지 문구가 비어 있을 수 있다 |
 | `warmpod_id` | warmpod 사건 id. 여러 warmpod 사건이 한 사건이면 목록. warmpod에서 이 사건으로 들어오는 링크에 쓴다 |
+| `progress[]` | 진행 경과. `date` (YYYY-MM 또는 YYYY-MM-DD), `kind` (`investigation` 조사, `sanction` 행정 처분, `criminal` 수사와 재판, `lawsuit` 소송 제기, `judgment` 판결, `mediation` 분쟁조정, `compensation` 회사 보상), `text` 한 문장 사실, `source` 1차 자료 주소. 전망이나 해석은 넣지 않는다 |
+| `progress_checked` | 진행 경과를 마지막으로 찾아본 날. `progress`가 있으면 반드시 있다 |
 | `sources` | 1차 자료 주소 |
 
 ## firms.json
